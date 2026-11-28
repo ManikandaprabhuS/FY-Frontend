@@ -4,6 +4,7 @@ import {FrameSpinner} from "../../../components/loaders/FrameLoader";
 import {authService} from "../../../services/auth.service";
 import {useAuthStore} from "../../../store/authStore";
 import {showLoading,showSuccess,showWarning,showApiError} from "../../../utils/toast";
+import {Button,Input} from '../../../components/ui/system';
 export type DeliveryAddress={id:string;addressLine:string;city:string;state:string;country:string;postalCode:string;contactPerson:string;contactNumber:string};
 
 type Values={contactPerson:string;contactNumber:string;addressLine:string;city:string;state:string;country:string;postalCode:string};
@@ -44,7 +45,7 @@ export default function CheckoutAddressForm({onSaved,onCancel}:{onSaved:(address
    const shown=touched[key]&&errors[key];
    return <div key={key} className={"fy-field fy-field--"+key} data-invalid={shown?true:undefined}>
     <label htmlFor={"addr-"+key}>{label}</label>
-    <input id={"addr-"+key} required maxLength={max} disabled={busy} autoComplete={autoComplete[key]}
+    <Input id={"addr-"+key} required maxLength={max} disabled={busy} autoComplete={autoComplete[key]}
      inputMode={key==="contactNumber"?"tel":key==="postalCode"?"numeric":undefined} type={key==="contactNumber"?"tel":"text"}
      aria-invalid={shown?true:undefined} aria-describedby={shown?"addr-"+key+"-error":undefined}
      value={values[key]} onBlur={()=>setTouched(previous=>({...previous,[key]:true}))}
@@ -53,8 +54,8 @@ export default function CheckoutAddressForm({onSaved,onCancel}:{onSaved:(address
    </div>;
   })}</div>
   <div className="fy-co-form__actions">
-   <button type="button" disabled={busy} onClick={()=>void save()} className="fy-co-btn fy-co-btn--solid">{busy?<><FrameSpinner/>Saving address…</>:"Save and use this address"}</button>
-   {onCancel&&<button type="button" disabled={busy} onClick={onCancel} className="fy-co-btn fy-co-btn--quiet">Cancel</button>}
+   <Button disabled={busy} onClick={()=>void save()} className="fy-co-btn fy-co-btn--solid">{busy?<><FrameSpinner/>Saving address…</>:"Save and use this address"}</Button>
+   {onCancel&&<Button variant="ghost" disabled={busy} onClick={onCancel} className="fy-co-btn fy-co-btn--quiet">Cancel</Button>}
   </div>
  </div>;
 }

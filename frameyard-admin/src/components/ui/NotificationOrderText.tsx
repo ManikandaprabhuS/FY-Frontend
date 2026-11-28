@@ -15,7 +15,8 @@ export default function NotificationOrderText({ text, notification, onRead, onNa
     ? stored : `${notification.title} ${notification.message}`.match(/\bFY-[A-Za-z0-9]+\b/)?.[0];
   if (!number) return <>{text}</>;
   const parts = text.split(number);
-  const href = '/admin/orders?search=' + encodeURIComponent(number);
+  const requestLink=notification.actionUrl?.startsWith('/admin/refund-requests?request=')?notification.actionUrl:undefined;
+  const href = requestLink??('/admin/orders?search=' + encodeURIComponent(number));
   return <>{parts.map((part, index) => <span key={index}>{index > 0 && <a href={href}
     className="font-bold hover:underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current"
     onClick={async event => {
@@ -25,6 +26,7 @@ export default function NotificationOrderText({ text, notification, onRead, onNa
       if (busy.current) return;
       busy.current = true;
       onRead();
+      if(requestLink){onNavigate?.();navigate(requestLink);busy.current=false;return;}
       try {
         const result = await orderService.getOrders({ search: number, page: 1, limit: 5 });
         const order = result.orders.find(item => item.orderNumber === number);

@@ -1,5 +1,8 @@
 export const normalizeOrderStatus = (status: unknown): string => typeof status === 'string' ? status.trim().replace(/[\s_-]+/g, '_').toUpperCase() : '';
 export const orderStatusStyles = {
+  REQUESTED:{backgroundColor:'#fffbeb',color:'#92400e',borderColor:'#fcd34d'},
+  UNDER_REVIEW:{backgroundColor:'#eff6ff',color:'#1d4ed8',borderColor:'#93c5fd'},
+  WITHDRAWN:{backgroundColor:'#f3f4f6',color:'#374151',borderColor:'#d1d5db'},
   INITIATED: {backgroundColor:'#fffbeb',color:'#92400e',borderColor:'#fcd34d'},
   COMPLETED: {backgroundColor:'#dcfce7',color:'#15803d',borderColor:'#86efac'},
   PENDING: { backgroundColor: '#fffbeb', color: '#92400e', borderColor: '#fcd34d' },

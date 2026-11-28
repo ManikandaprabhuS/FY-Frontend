@@ -49,6 +49,7 @@ const BookAppointmentPage = lazy(() => import('../features/customer/pages/BookAp
 const ContactUsPage = lazy(() => import('../features/customer/pages/ContactUsPage'));
 const StudioPage = lazy(() => import('../features/customer/pages/StudioPage'));
 const LazyFallback = <AuthPendingScreen />;
+const RefundRequestsPage=lazy(()=>import('../pages/refund-requests/RefundRequestsPage'));
 const lazyElement = (element: React.ReactNode) => <Suspense fallback={LazyFallback}>{element}</Suspense>;
 
 export const router = createBrowserRouter([
@@ -91,6 +92,7 @@ export const router = createBrowserRouter([
             path: 'overview',
             element: <OverviewPage />,
           },
+          {path:'refund-requests',element:<RefundRequestsPage/>},
           {
             path: 'products',
             element: <ProductsPage />,

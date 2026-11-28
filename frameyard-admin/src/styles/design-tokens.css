@@ -1,0 +1,84 @@
+@theme {
+  --color-primary: #000000;
+  --color-on-primary: #ffffff;
+  --color-secondary: #4b4b4b;
+  --color-tertiary: #1f1f1f;
+  --color-background: #f7f7f7;
+  --color-on-background: #0a0a0a;
+  --color-surface: #f7f7f7;
+  --color-on-surface: #0a0a0a;
+  --color-on-surface-variant: #4a4a4a;
+  --color-outline-variant: #c7c7c7;
+  
+  /* Containers */
+  --color-primary-container: #111111;
+  --color-secondary-container: #e5e5e5;
+  --color-on-secondary-container: #111111;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f1f1f1;
+  --color-surface-container-high: #e7e7e7;
+  --color-surface-container-highest: #dedede;
+  --color-error: #111111;
+  --color-error-container: #e5e5e5;
+  --color-on-error: #ffffff;
+  --color-on-error-container: #111111;
+  
+  /* Spacing */
+  --spacing-stack-md: 16px;
+  --spacing-margin-mobile: 16px;
+  --spacing-gutter: 24px;
+  --spacing-topbar-height: 64px;
+  --spacing-stack-sm: 8px;
+  --spacing-sidebar-width: 280px;
+  --spacing-margin-desktop: 32px;
+  --spacing-stack-lg: 24px;
+  --spacing-container-max: 1440px;
+  
+  /* Typography */
+  --font-sans: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+  /* Storefront (customer) tokens. New names only, so the admin dashboard is unaffected. */
+  --color-ink: #111111;
+  --color-mute: #595959;
+  --color-mat: #f3f3f3;
+  --color-rule: #e5e5e5;
+  --font-display: var(--font-sans);
+  --font-body: var(--font-sans);
+}
+/* Single source for new UI foundations. Legacy aliases above retain admin geometry
+   until that separately reviewed batch; no feature or media timing is defined here. */
+:root {
+ --fy-color-action:#000000; --fy-color-on-action:#ffffff; --fy-color-secondary-action:#222222;
+ --fy-color-ink:#111111; --fy-color-muted:#595959; --fy-color-muted-inverse:#bfbfbf; --fy-color-placeholder:#6b6b6b;
+ --fy-color-canvas:#f7f7f7; --fy-color-surface:#ffffff; --fy-color-surface-subtle:#f1f1f1;
+ --fy-color-border:#e5e5e5; --fy-color-control-border:#8a8a8a; --fy-color-disabled-surface:#f1f1f1;
+ --fy-color-focus:#111111;
+ --fy-color-success:#166534; --fy-color-success-surface:#dcfce7;
+ --fy-color-warning:#854d0e; --fy-color-warning-surface:#fef3c7;
+ --fy-color-error:#b91c1c; --fy-color-error-strong:#991b1b; --fy-color-error-surface:#fee2e2;
+ --fy-color-info:#1d4ed8; --fy-color-info-surface:#dbeafe;
+ --fy-font-family:var(--font-sans);
+ --fy-type-display:clamp(2.25rem,4vw,3rem); --fy-type-h1:clamp(1.75rem,2.3vw,2rem);
+ --fy-type-h2:1.5rem; --fy-type-h3:1.25rem; --fy-type-h4:1.125rem;
+ --fy-type-body:1rem; --fy-type-small:.875rem; --fy-type-caption:.75rem;
+ --fy-type-collection-title:clamp(1rem,1.35vw,1.125rem);
+ --fy-leading-heading:1.25; --fy-leading-body:1.5; --fy-leading-caption:1.333333;
+ --fy-weight-regular:400; --fy-weight-medium:500; --fy-weight-semibold:600; --fy-weight-bold:700; --fy-weight-display:800;
+ --fy-space-1:4px; --fy-space-2:8px; --fy-space-3:12px; --fy-space-4:16px;
+ --fy-space-5:20px; --fy-space-6:24px; --fy-space-8:32px; --fy-space-12:48px; --fy-space-16:64px;
+ --fy-radius-control:10px; --fy-radius-card:16px; --fy-radius-dialog:16px; --fy-radius-pill:999px;
+ --fy-border-width:1px; --fy-focus-width:2px; --fy-focus-offset:3px;
+ --fy-shadow-card:0 1px 3px rgb(0 0 0 / .08); --fy-shadow-dialog:0 20px 60px rgb(0 0 0 / .24);
+ --fy-shadow-image-text:-1px -1px 0 #fff,1px -1px 0 #fff,-1px 1px 0 #fff,1px 1px 0 #fff,0 1px 8px rgb(255 255 255 / .6);
+ --fy-content-width:1440px; --fy-prose-width:75ch; --fy-control-height:44px; --fy-textarea-height:128px;
+ --fy-toggle-width:48px; --fy-toggle-height:28px; --fy-toggle-thumb:20px; --fy-toggle-travel:20px;
+ --fy-icon-sm:16px; --fy-icon-md:20px; --fy-icon-lg:24px; --fy-icon-stroke:1.8;
+ --fy-z-base:0; --fy-z-header:50; --fy-z-drawer:160; --fy-z-dialog:250; --fy-z-toast:400;
+ --fy-breakpoint-phone:375px; --fy-breakpoint-tablet:768px; --fy-breakpoint-desktop:1024px; --fy-breakpoint-wide:1440px;
+ --fy-duration-control:160ms; --fy-duration-dialog:240ms; --fy-duration-spin:800ms;
+}
+/* Named breakpoint utilities; legacy breakpoints are unchanged in this batch. */
+@theme {
+ --breakpoint-fy-phone:375px; --breakpoint-fy-tablet:768px;
+ --breakpoint-fy-desktop:1024px; --breakpoint-fy-wide:1440px;
+}

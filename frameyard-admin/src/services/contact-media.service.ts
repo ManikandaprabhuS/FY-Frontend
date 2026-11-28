@@ -1,7 +1,7 @@
 import api from "./api";
 export const CONTACT_VIDEO_MAX=50*1024*1024,CONTACT_IMAGE_MAX=2*1024*1024;
 export type ContactMediaKind="video"|"poster"|"banner";
-export type ContactDetails={phone:string|null;email:string|null;studioName:string|null;address:string|null};
+export type ContactDetails={phone:string|null;email:string|null;studioName:string|null;address:string|null;businessFacts?:Partial<import('./business-facts.service').BusinessFacts>};
 export type ContactAsset={url:string;fileName:string;sizeBytes:number};
 export type ContactContent={videoUrl:string|null;posterUrl:string|null;bannerImageUrl:string|null;defaultVideoUrl:string|null;contactDetails:ContactDetails};
 export type ContactSettings={video:ContactAsset|null;poster:ContactAsset|null;banner:ContactAsset|null;defaultVideoUrl:string|null;contactDetails:ContactDetails;updatedAt:{storyboard:string|null;banner:string|null;details:string|null}};

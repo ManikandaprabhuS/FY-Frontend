@@ -136,11 +136,11 @@ const FrameWallSlide: React.FC<HeroSectionProps & { replayKey?: number }> = ({ f
 
       <div className="fy-wall__brand">
         {/* Letters rise in one after another, left to right; the tagline then slides up. */}
-        <h1 key={`title-${replayKey}`} id="fy-hero-title" className="fy-wall__title" aria-label="FrameYaad">
+        <p key={`title-${replayKey}`} id="fy-hero-title" className="fy-wall__title" aria-hidden="true">
           {Array.from('FrameYaad', (letter, index) => (
             <span key={index} className="fy-wall__letter" style={{ '--i': index } as React.CSSProperties} aria-hidden="true">{letter}</span>
           ))}
-        </h1>
+        </p>
         <p key={`tagline-${replayKey}`} className="fy-wall__tagline">
           <span className="fy-wall__tagline-mask"><span className="fy-wall__tagline-text">Preserve your memories</span></span>
         </p>

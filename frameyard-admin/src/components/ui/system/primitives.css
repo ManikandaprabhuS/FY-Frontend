@@ -1,0 +1,44 @@
+.fy-ui-icon{width:var(--fy-icon-md);height:var(--fy-icon-md);stroke-width:var(--fy-icon-stroke);flex-shrink:0}
+.fy-ui-icon[data-size=sm]{width:var(--fy-icon-sm);height:var(--fy-icon-sm)}
+.fy-ui-icon[data-size=lg]{width:var(--fy-icon-lg);height:var(--fy-icon-lg)}
+.fy-ui-button{display:inline-flex;align-items:center;justify-content:center;gap:var(--fy-space-2);min-height:var(--fy-control-height);padding:var(--fy-space-3) var(--fy-space-4);border:var(--fy-border-width) solid var(--fy-color-action);border-radius:var(--fy-radius-control);background:var(--fy-color-action);color:var(--fy-color-on-action);font:inherit;font-size:var(--fy-type-body);font-weight:var(--fy-weight-semibold);line-height:var(--fy-leading-body);text-align:center;cursor:pointer;transition:background-color var(--fy-duration-control),color var(--fy-duration-control)}
+.fy-ui-button[data-variant=secondary]{background:var(--fy-color-surface);color:var(--fy-color-ink);border-color:var(--fy-color-control-border)}
+.fy-ui-button[data-variant=ghost]{background:transparent;color:var(--fy-color-ink);border-color:transparent}
+.fy-ui-button[data-variant=danger]{background:var(--fy-color-error);border-color:var(--fy-color-error);color:var(--fy-color-on-action)}
+.fy-ui-button[data-size=sm]{padding-inline:var(--fy-space-3)}
+.fy-ui-button[data-size=lg]{padding:var(--fy-space-4) var(--fy-space-6)}
+.fy-ui-button:disabled{background:var(--fy-color-disabled-surface);border-color:var(--fy-color-border);color:var(--fy-color-muted);cursor:not-allowed}
+@media(hover:hover){.fy-ui-button:not(:disabled):hover{background:var(--fy-color-secondary-action);color:var(--fy-color-on-action)}.fy-ui-button[data-variant=secondary]:not(:disabled):hover,.fy-ui-button[data-variant=ghost]:not(:disabled):hover{background:var(--fy-color-surface-subtle);color:var(--fy-color-ink)}.fy-ui-button[data-variant=danger]:not(:disabled):hover{background:var(--fy-color-error-strong)}}
+.fy-ui-button:focus-visible,.fy-ui-control:focus-visible,.fy-ui-tabs button:focus-visible,.fy-ui-toggle input:focus-visible+.fy-ui-toggle__track{outline:var(--fy-focus-width) solid var(--fy-color-focus);outline-offset:var(--fy-focus-offset)}
+.fy-ui-control{display:block;box-sizing:border-box;min-width:0;width:100%;min-height:var(--fy-control-height);border:var(--fy-border-width) solid var(--fy-color-control-border);border-radius:var(--fy-radius-control);padding:var(--fy-space-3);background:var(--fy-color-surface);color:var(--fy-color-ink);font:inherit;font-size:var(--fy-type-body);line-height:var(--fy-leading-body)}
+.fy-ui-control::placeholder{color:var(--fy-color-placeholder);opacity:1}
+.fy-ui-control[aria-invalid=true]{border-color:var(--fy-color-error)}
+.fy-ui-control:disabled,.fy-ui-control[readonly]{background:var(--fy-color-disabled-surface);color:var(--fy-color-muted)}
+textarea.fy-ui-control{min-height:var(--fy-textarea-height);resize:vertical}
+.fy-ui-field{display:grid;gap:var(--fy-space-2);min-width:0}
+.fy-ui-field>label{font-size:var(--fy-type-body);font-weight:var(--fy-weight-semibold)}
+.fy-ui-help{display:block;color:var(--fy-color-muted);font-size:var(--fy-type-small);line-height:var(--fy-leading-body)}
+.fy-ui-error,.fy-ui-required{color:var(--fy-color-error)}
+.fy-ui-error{font-size:var(--fy-type-body);line-height:var(--fy-leading-body)}
+.fy-ui-toggle{position:relative;display:flex;align-items:center;gap:var(--fy-space-3);min-height:var(--fy-control-height);cursor:pointer}
+.fy-ui-toggle input{position:absolute;z-index:1;opacity:0;width:var(--fy-control-height);height:var(--fy-control-height);margin:0}
+.fy-ui-toggle__track{position:relative;flex-shrink:0;width:var(--fy-toggle-width);height:var(--fy-toggle-height);border-radius:var(--fy-radius-pill);background:var(--fy-color-control-border)}
+.fy-ui-toggle__track::after{content:'';position:absolute;inset:var(--fy-space-1) auto var(--fy-space-1) var(--fy-space-1);width:var(--fy-toggle-thumb);border-radius:var(--fy-radius-pill);background:var(--fy-color-surface);transition:transform var(--fy-duration-control)}
+.fy-ui-toggle input:checked+.fy-ui-toggle__track{background:var(--fy-color-action)}
+.fy-ui-toggle input:checked+.fy-ui-toggle__track::after{transform:translateX(var(--fy-toggle-travel))}
+.fy-ui-toggle:has(input:disabled){cursor:not-allowed;color:var(--fy-color-muted)}
+.fy-ui-card{min-width:0;border:var(--fy-border-width) solid var(--fy-color-border);border-radius:var(--fy-radius-card);padding:var(--fy-space-6);background:var(--fy-color-surface);color:var(--fy-color-ink);box-shadow:var(--fy-shadow-card)}
+.fy-ui-state{display:grid;justify-items:center;gap:var(--fy-space-4);text-align:center}
+.fy-ui-state :is(h1,h2,h3){font-size:var(--fy-type-h2);line-height:var(--fy-leading-heading);font-weight:var(--fy-weight-bold)}
+.fy-ui-state>p{font-size:var(--fy-type-body);line-height:var(--fy-leading-body);max-width:var(--fy-prose-width);color:var(--fy-color-muted)}
+.fy-ui-state__actions{display:flex;justify-content:center;flex-wrap:wrap;gap:var(--fy-space-3)}
+.fy-ui-tabs{display:flex;gap:var(--fy-space-2);max-width:100%;overflow-x:auto}
+.fy-ui-tabs button{flex-shrink:0;min-height:var(--fy-control-height);border:var(--fy-border-width) solid var(--fy-color-control-border);border-radius:var(--fy-radius-control);padding:var(--fy-space-2) var(--fy-space-4);font-size:var(--fy-type-body);background:var(--fy-color-surface);color:var(--fy-color-ink)}
+.fy-ui-tabs button[aria-selected=true]{background:var(--fy-color-action);color:var(--fy-color-on-action);border-color:var(--fy-color-action)}
+.fy-ui-dialog{border-radius:var(--fy-radius-dialog)!important;box-shadow:var(--fy-shadow-dialog)!important}
+body>div:has(>.fy-ui-dialog){z-index:var(--fy-z-dialog)}
+.fy-ui-dialog h2{font-size:var(--fy-type-h3);line-height:var(--fy-leading-heading)}
+.fy-ui-dialog button[aria-label="Close dialog"]{min-width:var(--fy-control-height);min-height:var(--fy-control-height)}
+@keyframes fy-ui-spin{to{transform:rotate(360deg)}}
+.fy-ui-spin{animation:fy-ui-spin var(--fy-duration-spin) linear infinite}
+@media(prefers-reduced-motion:reduce){.fy-ui-button,.fy-ui-toggle__track::after{transition:none}.fy-ui-spin{animation:none}}

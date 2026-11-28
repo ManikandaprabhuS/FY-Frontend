@@ -1,0 +1,1281 @@
+[
+  {
+    "name": "customer-login",
+    "samples": [
+      {
+        "kind": "icon",
+        "text": "",
+        "foreground": "rgb(17, 17, 17)",
+        "background": [
+          255,
+          255,
+          255
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 18.883060964594996,
+        "borderColor": "rgb(17, 17, 17)",
+        "borderContrast": 18.883060964594996,
+        "stroke": null,
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "icon",
+        "text": "",
+        "foreground": "rgb(119, 119, 119)",
+        "background": [
+          255,
+          255,
+          255
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 4.478089453577214,
+        "borderColor": "rgb(119, 119, 119)",
+        "borderContrast": 4.478089453577214,
+        "stroke": "2",
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "icon",
+        "text": "",
+        "foreground": "rgb(255, 255, 255)",
+        "background": [
+          17,
+          17,
+          17
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 18.883060964594996,
+        "borderColor": "rgb(255, 255, 255)",
+        "borderContrast": 18.883060964594996,
+        "stroke": "2",
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "icon",
+        "text": "",
+        "foreground": "rgb(17, 17, 17)",
+        "background": [
+          255,
+          255,
+          255
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 18.883060964594996,
+        "borderColor": "rgb(17, 17, 17)",
+        "borderContrast": 18.883060964594996,
+        "stroke": null,
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "icon",
+        "text": "",
+        "foreground": "rgb(17, 17, 17)",
+        "background": [
+          255,
+          255,
+          255
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 18.883060964594996,
+        "borderColor": "rgb(17, 17, 17)",
+        "borderContrast": 18.883060964594996,
+        "stroke": "1.6",
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "icon",
+        "text": "",
+        "foreground": "rgb(255, 255, 255)",
+        "background": [
+          17,
+          17,
+          17
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 18.883060964594996,
+        "borderColor": "rgb(255, 255, 255)",
+        "borderContrast": 18.883060964594996,
+        "stroke": "1.7",
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "icon",
+        "text": "",
+        "foreground": "rgb(17, 17, 17)",
+        "background": [
+          255,
+          255,
+          255
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 18.883060964594996,
+        "borderColor": "rgb(17, 17, 17)",
+        "borderContrast": 18.883060964594996,
+        "stroke": "1.6",
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "icon",
+        "text": "",
+        "foreground": "rgb(17, 17, 17)",
+        "background": [
+          255,
+          255,
+          255
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 18.883060964594996,
+        "borderColor": "rgb(17, 17, 17)",
+        "borderContrast": 18.883060964594996,
+        "stroke": "1.6",
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "icon",
+        "text": "",
+        "foreground": "rgb(17, 17, 17)",
+        "background": [
+          255,
+          255,
+          255
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 18.883060964594996,
+        "borderColor": "rgb(17, 17, 17)",
+        "borderContrast": 18.883060964594996,
+        "stroke": "1.6",
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "icon",
+        "text": "",
+        "foreground": "rgb(17, 17, 17)",
+        "background": [
+          255,
+          255,
+          255
+        ],
+        "elementOpacityProduct": 0,
+        "rawColorContrast": 18.883060964594996,
+        "borderColor": "rgb(17, 17, 17)",
+        "borderContrast": 18.883060964594996,
+        "stroke": "1.6",
+        "note": "Raw color contrast excludes ancestor/group opacity; disabled WCAG exception applies"
+      }
+    ]
+  },
+  {
+    "name": "admin-employees",
+    "samples": [
+      {
+        "kind": "icon",
+        "text": "",
+        "foreground": "rgb(10, 10, 10)",
+        "background": [
+          247,
+          247,
+          247
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 18.480359606270653,
+        "borderColor": "rgb(10, 10, 10)",
+        "borderContrast": 18.480359606270653,
+        "stroke": "2",
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "icon",
+        "text": "",
+        "foreground": "rgb(75, 75, 75)",
+        "background": [
+          247,
+          247,
+          247
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 8.14315452894031,
+        "borderColor": "rgb(75, 75, 75)",
+        "borderContrast": 8.14315452894031,
+        "stroke": "2",
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "icon",
+        "text": "",
+        "foreground": "rgb(75, 75, 75)",
+        "background": [
+          247,
+          247,
+          247
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 8.14315452894031,
+        "borderColor": "rgb(75, 75, 75)",
+        "borderContrast": 8.14315452894031,
+        "stroke": "2",
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "icon",
+        "text": "",
+        "foreground": "rgb(75, 75, 75)",
+        "background": [
+          247,
+          247,
+          247
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 8.14315452894031,
+        "borderColor": "rgb(75, 75, 75)",
+        "borderContrast": 8.14315452894031,
+        "stroke": "2",
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "icon",
+        "text": "",
+        "foreground": "rgb(75, 75, 75)",
+        "background": [
+          247,
+          247,
+          247
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 8.14315452894031,
+        "borderColor": "rgb(75, 75, 75)",
+        "borderContrast": 8.14315452894031,
+        "stroke": "2",
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "icon",
+        "text": "",
+        "foreground": "rgb(75, 75, 75)",
+        "background": [
+          247,
+          247,
+          247
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 8.14315452894031,
+        "borderColor": "rgb(75, 75, 75)",
+        "borderContrast": 8.14315452894031,
+        "stroke": "2",
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "icon",
+        "text": "",
+        "foreground": "rgb(75, 75, 75)",
+        "background": [
+          247,
+          247,
+          247
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 8.14315452894031,
+        "borderColor": "rgb(75, 75, 75)",
+        "borderContrast": 8.14315452894031,
+        "stroke": "2",
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "icon",
+        "text": "",
+        "foreground": "rgb(75, 75, 75)",
+        "background": [
+          247,
+          247,
+          247
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 8.14315452894031,
+        "borderColor": "rgb(75, 75, 75)",
+        "borderContrast": 8.14315452894031,
+        "stroke": "2",
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "icon",
+        "text": "",
+        "foreground": "rgb(75, 75, 75)",
+        "background": [
+          247,
+          247,
+          247
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 8.14315452894031,
+        "borderColor": "rgb(75, 75, 75)",
+        "borderContrast": 8.14315452894031,
+        "stroke": "2",
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "icon",
+        "text": "",
+        "foreground": "rgb(75, 75, 75)",
+        "background": [
+          247,
+          247,
+          247
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 8.14315452894031,
+        "borderColor": "rgb(75, 75, 75)",
+        "borderContrast": 8.14315452894031,
+        "stroke": "2",
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "icon",
+        "text": "",
+        "foreground": "rgb(75, 75, 75)",
+        "background": [
+          247,
+          247,
+          247
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 8.14315452894031,
+        "borderColor": "rgb(75, 75, 75)",
+        "borderContrast": 8.14315452894031,
+        "stroke": "2",
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "icon",
+        "text": "",
+        "foreground": "rgb(75, 75, 75)",
+        "background": [
+          247,
+          247,
+          247
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 8.14315452894031,
+        "borderColor": "rgb(75, 75, 75)",
+        "borderContrast": 8.14315452894031,
+        "stroke": "2",
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "icon",
+        "text": "",
+        "foreground": "rgb(75, 75, 75)",
+        "background": [
+          247,
+          247,
+          247
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 8.14315452894031,
+        "borderColor": "rgb(75, 75, 75)",
+        "borderContrast": 8.14315452894031,
+        "stroke": "2",
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "icon",
+        "text": "",
+        "foreground": "rgb(0, 0, 0)",
+        "background": [
+          229,
+          229,
+          229
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 16.67075583052387,
+        "borderColor": "rgb(0, 0, 0)",
+        "borderContrast": 16.67075583052387,
+        "stroke": "2",
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "icon",
+        "text": "",
+        "foreground": "rgb(75, 75, 75)",
+        "background": [
+          247,
+          247,
+          247
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 8.14315452894031,
+        "borderColor": "rgb(75, 75, 75)",
+        "borderContrast": 8.14315452894031,
+        "stroke": "2",
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "icon",
+        "text": "",
+        "foreground": "rgb(75, 75, 75)",
+        "background": [
+          247,
+          247,
+          247
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 8.14315452894031,
+        "borderColor": "rgb(75, 75, 75)",
+        "borderContrast": 8.14315452894031,
+        "stroke": "2",
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "icon",
+        "text": "",
+        "foreground": "rgb(74, 74, 74)",
+        "background": [
+          247,
+          247,
+          247
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 8.272501674043612,
+        "borderColor": "rgb(74, 74, 74)",
+        "borderContrast": 8.272501674043612,
+        "stroke": "2",
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "icon",
+        "text": "",
+        "foreground": "rgb(74, 74, 74)",
+        "background": [
+          255,
+          255,
+          255
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 8.862392129950917,
+        "borderColor": "rgb(74, 74, 74)",
+        "borderContrast": 8.862392129950917,
+        "stroke": "2",
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "icon",
+        "text": "",
+        "foreground": "rgb(74, 74, 74)",
+        "background": [
+          255,
+          255,
+          255
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 8.862392129950917,
+        "borderColor": "rgb(74, 74, 74)",
+        "borderContrast": 8.862392129950917,
+        "stroke": "2",
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "icon",
+        "text": "",
+        "foreground": "rgb(74, 74, 74)",
+        "background": [
+          255,
+          255,
+          255
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 8.862392129950917,
+        "borderColor": "rgb(74, 74, 74)",
+        "borderContrast": 8.862392129950917,
+        "stroke": "2",
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "icon",
+        "text": "",
+        "foreground": "rgb(98, 68, 179)",
+        "background": [
+          237,
+          232,
+          255
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 5.868154807865379,
+        "borderColor": "rgb(98, 68, 179)",
+        "borderContrast": 5.868154807865379,
+        "stroke": "2",
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "icon",
+        "text": "",
+        "foreground": "rgb(255, 255, 255)",
+        "background": [
+          51,
+          36,
+          119
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 12.654460674503342,
+        "borderColor": "rgb(255, 255, 255)",
+        "borderContrast": 12.654460674503342,
+        "stroke": "2",
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "icon",
+        "text": "",
+        "foreground": "rgb(199, 199, 199)",
+        "background": [
+          250,
+          249,
+          253
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 1.6126743163196664,
+        "borderColor": "rgb(199, 199, 199)",
+        "borderContrast": 1.6126743163196664,
+        "stroke": "2",
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "placeholder",
+        "text": "Search name, email, phone, or ID...",
+        "foreground": "oklab(0.214676 -0.000399619 -0.0226189 / 0.5)",
+        "background": [
+          250,
+          249,
+          253
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 3.366472141089273,
+        "borderColor": "rgb(21, 25, 36)",
+        "borderContrast": 16.74458446242107,
+        "stroke": null,
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "icon",
+        "text": "",
+        "foreground": "rgb(21, 25, 36)",
+        "background": [
+          255,
+          255,
+          255
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 17.552464916207143,
+        "borderColor": "rgb(21, 25, 36)",
+        "borderContrast": 17.552464916207143,
+        "stroke": "2",
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "icon",
+        "text": "",
+        "foreground": "rgb(21, 25, 36)",
+        "background": [
+          255,
+          255,
+          255
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 17.552464916207143,
+        "borderColor": "rgb(21, 25, 36)",
+        "borderContrast": 17.552464916207143,
+        "stroke": "2",
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "icon",
+        "text": "",
+        "foreground": "rgb(211, 40, 67)",
+        "background": [
+          255,
+          243,
+          245
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 4.66758549389911,
+        "borderColor": "rgb(211, 40, 67)",
+        "borderContrast": 4.66758549389911,
+        "stroke": "2",
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "disabled button",
+        "text": "Previous",
+        "foreground": "rgb(150, 145, 161)",
+        "background": [
+          248,
+          247,
+          251
+        ],
+        "elementOpacityProduct": 0.55,
+        "rawColorContrast": 2.869386586026024,
+        "borderColor": "rgb(222, 220, 231)",
+        "borderContrast": 1.2704699747854886,
+        "stroke": null,
+        "note": "Raw color contrast excludes ancestor/group opacity; disabled WCAG exception applies"
+      },
+      {
+        "kind": "disabled button",
+        "text": "Next",
+        "foreground": "rgb(150, 145, 161)",
+        "background": [
+          248,
+          247,
+          251
+        ],
+        "elementOpacityProduct": 0.55,
+        "rawColorContrast": 2.869386586026024,
+        "borderColor": "rgb(222, 220, 231)",
+        "borderContrast": 1.2704699747854886,
+        "stroke": null,
+        "note": "Raw color contrast excludes ancestor/group opacity; disabled WCAG exception applies"
+      }
+    ]
+  },
+  {
+    "name": "create-employee",
+    "samples": [
+      {
+        "kind": "icon",
+        "text": "",
+        "foreground": "rgb(10, 10, 10)",
+        "background": [
+          247,
+          247,
+          247
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 18.480359606270653,
+        "borderColor": "rgb(10, 10, 10)",
+        "borderContrast": 18.480359606270653,
+        "stroke": "2",
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "icon",
+        "text": "",
+        "foreground": "rgb(75, 75, 75)",
+        "background": [
+          247,
+          247,
+          247
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 8.14315452894031,
+        "borderColor": "rgb(75, 75, 75)",
+        "borderContrast": 8.14315452894031,
+        "stroke": "2",
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "icon",
+        "text": "",
+        "foreground": "rgb(75, 75, 75)",
+        "background": [
+          247,
+          247,
+          247
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 8.14315452894031,
+        "borderColor": "rgb(75, 75, 75)",
+        "borderContrast": 8.14315452894031,
+        "stroke": "2",
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "icon",
+        "text": "",
+        "foreground": "rgb(75, 75, 75)",
+        "background": [
+          247,
+          247,
+          247
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 8.14315452894031,
+        "borderColor": "rgb(75, 75, 75)",
+        "borderContrast": 8.14315452894031,
+        "stroke": "2",
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "icon",
+        "text": "",
+        "foreground": "rgb(75, 75, 75)",
+        "background": [
+          247,
+          247,
+          247
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 8.14315452894031,
+        "borderColor": "rgb(75, 75, 75)",
+        "borderContrast": 8.14315452894031,
+        "stroke": "2",
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "icon",
+        "text": "",
+        "foreground": "rgb(75, 75, 75)",
+        "background": [
+          247,
+          247,
+          247
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 8.14315452894031,
+        "borderColor": "rgb(75, 75, 75)",
+        "borderContrast": 8.14315452894031,
+        "stroke": "2",
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "icon",
+        "text": "",
+        "foreground": "rgb(75, 75, 75)",
+        "background": [
+          247,
+          247,
+          247
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 8.14315452894031,
+        "borderColor": "rgb(75, 75, 75)",
+        "borderContrast": 8.14315452894031,
+        "stroke": "2",
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "icon",
+        "text": "",
+        "foreground": "rgb(75, 75, 75)",
+        "background": [
+          247,
+          247,
+          247
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 8.14315452894031,
+        "borderColor": "rgb(75, 75, 75)",
+        "borderContrast": 8.14315452894031,
+        "stroke": "2",
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "icon",
+        "text": "",
+        "foreground": "rgb(75, 75, 75)",
+        "background": [
+          247,
+          247,
+          247
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 8.14315452894031,
+        "borderColor": "rgb(75, 75, 75)",
+        "borderContrast": 8.14315452894031,
+        "stroke": "2",
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "icon",
+        "text": "",
+        "foreground": "rgb(75, 75, 75)",
+        "background": [
+          247,
+          247,
+          247
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 8.14315452894031,
+        "borderColor": "rgb(75, 75, 75)",
+        "borderContrast": 8.14315452894031,
+        "stroke": "2",
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "icon",
+        "text": "",
+        "foreground": "rgb(75, 75, 75)",
+        "background": [
+          247,
+          247,
+          247
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 8.14315452894031,
+        "borderColor": "rgb(75, 75, 75)",
+        "borderContrast": 8.14315452894031,
+        "stroke": "2",
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "icon",
+        "text": "",
+        "foreground": "rgb(75, 75, 75)",
+        "background": [
+          247,
+          247,
+          247
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 8.14315452894031,
+        "borderColor": "rgb(75, 75, 75)",
+        "borderContrast": 8.14315452894031,
+        "stroke": "2",
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "icon",
+        "text": "",
+        "foreground": "rgb(75, 75, 75)",
+        "background": [
+          247,
+          247,
+          247
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 8.14315452894031,
+        "borderColor": "rgb(75, 75, 75)",
+        "borderContrast": 8.14315452894031,
+        "stroke": "2",
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "icon",
+        "text": "",
+        "foreground": "rgb(0, 0, 0)",
+        "background": [
+          229,
+          229,
+          229
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 16.67075583052387,
+        "borderColor": "rgb(0, 0, 0)",
+        "borderContrast": 16.67075583052387,
+        "stroke": "2",
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "icon",
+        "text": "",
+        "foreground": "rgb(75, 75, 75)",
+        "background": [
+          247,
+          247,
+          247
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 8.14315452894031,
+        "borderColor": "rgb(75, 75, 75)",
+        "borderContrast": 8.14315452894031,
+        "stroke": "2",
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "icon",
+        "text": "",
+        "foreground": "rgb(75, 75, 75)",
+        "background": [
+          247,
+          247,
+          247
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 8.14315452894031,
+        "borderColor": "rgb(75, 75, 75)",
+        "borderContrast": 8.14315452894031,
+        "stroke": "2",
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "icon",
+        "text": "",
+        "foreground": "rgb(74, 74, 74)",
+        "background": [
+          247,
+          247,
+          247
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 8.272501674043612,
+        "borderColor": "rgb(74, 74, 74)",
+        "borderContrast": 8.272501674043612,
+        "stroke": "2",
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "icon",
+        "text": "",
+        "foreground": "rgb(74, 74, 74)",
+        "background": [
+          255,
+          255,
+          255
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 8.862392129950917,
+        "borderColor": "rgb(74, 74, 74)",
+        "borderContrast": 8.862392129950917,
+        "stroke": "2",
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "icon",
+        "text": "",
+        "foreground": "rgb(74, 74, 74)",
+        "background": [
+          255,
+          255,
+          255
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 8.862392129950917,
+        "borderColor": "rgb(74, 74, 74)",
+        "borderContrast": 8.862392129950917,
+        "stroke": "2",
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "icon",
+        "text": "",
+        "foreground": "rgb(74, 74, 74)",
+        "background": [
+          255,
+          255,
+          255
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 8.862392129950917,
+        "borderColor": "rgb(74, 74, 74)",
+        "borderContrast": 8.862392129950917,
+        "stroke": "2",
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "icon",
+        "text": "",
+        "foreground": "rgb(98, 68, 179)",
+        "background": [
+          237,
+          232,
+          255
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 5.868154807865379,
+        "borderColor": "rgb(98, 68, 179)",
+        "borderContrast": 5.868154807865379,
+        "stroke": "2",
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "icon",
+        "text": "",
+        "foreground": "rgb(255, 255, 255)",
+        "background": [
+          51,
+          36,
+          119
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 12.654460674503342,
+        "borderColor": "rgb(255, 255, 255)",
+        "borderContrast": 12.654460674503342,
+        "stroke": "2",
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "icon",
+        "text": "",
+        "foreground": "rgb(199, 199, 199)",
+        "background": [
+          250,
+          249,
+          253
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 1.6126743163196664,
+        "borderColor": "rgb(199, 199, 199)",
+        "borderContrast": 1.6126743163196664,
+        "stroke": "2",
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "placeholder",
+        "text": "Search name, email, phone, or ID...",
+        "foreground": "oklab(0.214676 -0.000399619 -0.0226189 / 0.5)",
+        "background": [
+          250,
+          249,
+          253
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 3.366472141089273,
+        "borderColor": "rgb(21, 25, 36)",
+        "borderContrast": 16.74458446242107,
+        "stroke": null,
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "icon",
+        "text": "",
+        "foreground": "rgb(21, 25, 36)",
+        "background": [
+          255,
+          255,
+          255
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 17.552464916207143,
+        "borderColor": "rgb(21, 25, 36)",
+        "borderContrast": 17.552464916207143,
+        "stroke": "2",
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "icon",
+        "text": "",
+        "foreground": "rgb(21, 25, 36)",
+        "background": [
+          255,
+          255,
+          255
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 17.552464916207143,
+        "borderColor": "rgb(21, 25, 36)",
+        "borderContrast": 17.552464916207143,
+        "stroke": "2",
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "icon",
+        "text": "",
+        "foreground": "rgb(211, 40, 67)",
+        "background": [
+          255,
+          243,
+          245
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 4.66758549389911,
+        "borderColor": "rgb(211, 40, 67)",
+        "borderContrast": 4.66758549389911,
+        "stroke": "2",
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "disabled button",
+        "text": "Previous",
+        "foreground": "rgb(150, 145, 161)",
+        "background": [
+          248,
+          247,
+          251
+        ],
+        "elementOpacityProduct": 0.55,
+        "rawColorContrast": 2.869386586026024,
+        "borderColor": "rgb(222, 220, 231)",
+        "borderContrast": 1.2704699747854886,
+        "stroke": null,
+        "note": "Raw color contrast excludes ancestor/group opacity; disabled WCAG exception applies"
+      },
+      {
+        "kind": "disabled button",
+        "text": "Next",
+        "foreground": "rgb(150, 145, 161)",
+        "background": [
+          248,
+          247,
+          251
+        ],
+        "elementOpacityProduct": 0.55,
+        "rawColorContrast": 2.869386586026024,
+        "borderColor": "rgb(222, 220, 231)",
+        "borderContrast": 1.2704699747854886,
+        "stroke": null,
+        "note": "Raw color contrast excludes ancestor/group opacity; disabled WCAG exception applies"
+      },
+      {
+        "kind": "icon",
+        "text": "",
+        "foreground": "rgb(96, 66, 178)",
+        "background": [
+          238,
+          231,
+          255
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 5.997499607112405,
+        "borderColor": "rgb(96, 66, 178)",
+        "borderContrast": 5.997499607112405,
+        "stroke": "2",
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "icon",
+        "text": "",
+        "foreground": "rgb(74, 74, 74)",
+        "background": [
+          255,
+          255,
+          255
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 8.862392129950917,
+        "borderColor": "rgb(74, 74, 74)",
+        "borderContrast": 8.862392129950917,
+        "stroke": "2",
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "icon",
+        "text": "",
+        "foreground": "rgb(121, 113, 139)",
+        "background": [
+          255,
+          255,
+          255
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 4.617559937941614,
+        "borderColor": "rgb(121, 113, 139)",
+        "borderContrast": 4.617559937941614,
+        "stroke": "2",
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "placeholder",
+        "text": "Employee Name",
+        "foreground": "rgb(148, 139, 159)",
+        "background": [
+          255,
+          255,
+          255
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 3.2543668384741857,
+        "borderColor": "rgb(217, 212, 228)",
+        "borderContrast": 1.4494730869903922,
+        "stroke": null,
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "icon",
+        "text": "",
+        "foreground": "rgb(121, 113, 139)",
+        "background": [
+          255,
+          255,
+          255
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 4.617559937941614,
+        "borderColor": "rgb(121, 113, 139)",
+        "borderContrast": 4.617559937941614,
+        "stroke": "2",
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "placeholder",
+        "text": "Email Address",
+        "foreground": "rgb(148, 139, 159)",
+        "background": [
+          255,
+          255,
+          255
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 3.2543668384741857,
+        "borderColor": "rgb(217, 212, 228)",
+        "borderContrast": 1.4494730869903922,
+        "stroke": null,
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "icon",
+        "text": "",
+        "foreground": "rgb(121, 113, 139)",
+        "background": [
+          255,
+          255,
+          255
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 4.617559937941614,
+        "borderColor": "rgb(121, 113, 139)",
+        "borderContrast": 4.617559937941614,
+        "stroke": "2",
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "placeholder",
+        "text": "Phone Number (optional)",
+        "foreground": "rgb(148, 139, 159)",
+        "background": [
+          255,
+          255,
+          255
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 3.2543668384741857,
+        "borderColor": "rgb(217, 212, 228)",
+        "borderContrast": 1.4494730869903922,
+        "stroke": null,
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "icon",
+        "text": "",
+        "foreground": "rgb(121, 113, 139)",
+        "background": [
+          255,
+          255,
+          255
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 4.617559937941614,
+        "borderColor": "rgb(121, 113, 139)",
+        "borderContrast": 4.617559937941614,
+        "stroke": "2",
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "placeholder",
+        "text": "Temporary Password",
+        "foreground": "rgb(148, 139, 159)",
+        "background": [
+          255,
+          255,
+          255
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 3.2543668384741857,
+        "borderColor": "rgb(217, 212, 228)",
+        "borderContrast": 1.4494730869903922,
+        "stroke": null,
+        "note": "Solid-color sample; gradients/images not assessed"
+      },
+      {
+        "kind": "icon",
+        "text": "",
+        "foreground": "rgb(61, 52, 87)",
+        "background": [
+          255,
+          255,
+          255
+        ],
+        "elementOpacityProduct": 1,
+        "rawColorContrast": 11.492739848317541,
+        "borderColor": "rgb(61, 52, 87)",
+        "borderContrast": 11.492739848317541,
+        "stroke": "2",
+        "note": "Solid-color sample; gradients/images not assessed"
+      }
+    ]
+  }
+]

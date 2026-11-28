@@ -124,6 +124,7 @@ export interface OrderRefundFields {
  refundHistory?:Array<{status:string;changedAt:string;changedBy:{id:string;role:string}}>;
 }
 export interface Order extends OrderRefundFields {
+  deliveredAt?:string|null;refundedAmount?:number;completedReturnRefund?:number;refundRequests?:Array<{id:string;status:string}>;
   customerPhotoAllowed?:boolean;
   photoId?: string|null; photoFileName?: string|null; photoSizeBytes?: number|null;
   photoDeleted?:boolean;photoDeletedAt?:string|null;photoDeletedBy?:string|null;

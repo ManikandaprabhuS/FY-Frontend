@@ -22,6 +22,7 @@ import type { Product } from '../../../types';
 import { useCustomerCommerce } from '../hooks/useCustomerCommerce';
 import FrameyaadArtsComingSoon from '../components/FrameyaadArtsComingSoon';
 import {usePageMetadata} from '../../../hooks/usePageMetadata';
+import {Button,Card,useDialogFocus} from '../../../components/ui/system';
 
 const PRODUCTS_PER_PAGE = 12;
 
@@ -90,6 +91,8 @@ const CustomerProductsPage: React.FC<{artsOnly?:boolean}> = ({artsOnly=false}) =
   const [sort, setSort] = useState<SortOption>('featured');
   const [page, setPage] = useState(1);
   const [filtersOpen, setFiltersOpen] = useState(false);
+  const filterDialog=useRef<HTMLDivElement>(null);
+  useDialogFocus(filterDialog,filtersOpen,()=>setFiltersOpen(false));
   const [priceDraft, setPriceDraft] = useState('');
 
   // Hero: as it scrolls out of view, --hero-p runs 0 → 1 and the CSS fades it away.
@@ -227,13 +230,8 @@ const CustomerProductsPage: React.FC<{artsOnly?:boolean}> = ({artsOnly=false}) =
     if (!filtersOpen) return;
     const previousOverflow = document.body.style.overflow;
     document.body.style.overflow = 'hidden';
-    const onKeyDown = (event: KeyboardEvent) => {
-      if (event.key === 'Escape') setFiltersOpen(false);
-    };
-    window.addEventListener('keydown', onKeyDown);
     return () => {
       document.body.style.overflow = previousOverflow;
-      window.removeEventListener('keydown', onKeyDown);
     };
   }, [filtersOpen]);
 
@@ -353,7 +351,7 @@ const CustomerProductsPage: React.FC<{artsOnly?:boolean}> = ({artsOnly=false}) =
   if(artsOnly&&catalogReady&&!loading&&!error&&facets&&facets.inStock+facets.outOfStock===0)return <FrameyaadArtsComingSoon/>;
 
   return (
-    <section className="min-h-screen bg-white">
+    <section className="fy-core fy-core--catalog min-h-screen bg-white">
       {/* Hero: a gallery wall of frames under the see-through navbar, with the tab's name. */}
       <header ref={heroRef} className="fy-shop-hero">
         <img src={shopHero} alt="" className="fy-shop-hero__img" decoding="async" fetchPriority="high" />
@@ -403,7 +401,7 @@ const CustomerProductsPage: React.FC<{artsOnly?:boolean}> = ({artsOnly=false}) =
         <aside className="sticky top-[148px] hidden max-h-[calc(100vh-164px)] w-[272px] shrink-0 overflow-y-auto lg:block" aria-label="Filters">
           <div className="fy-filter">
             <div className="fy-filter__head">
-              <span>Shop by</span>
+              <h2>Shop by</h2>
               {activeFilterCount > 0 && <button type="button" onClick={clearFilters} className="fy-filter__clear">Clear all</button>}
             </div>
             {filterGroups}
@@ -486,9 +484,9 @@ const CustomerProductsPage: React.FC<{artsOnly?:boolean}> = ({artsOnly=false}) =
       {filtersOpen && (
         <div className="fixed inset-0 z-[160] lg:hidden" role="dialog" aria-modal="true" aria-label="Filter frames">
           <button type="button" aria-label="Close filters" className="fy-sheet-backdrop absolute inset-0 bg-ink/40" onClick={() => setFiltersOpen(false)} />
-          <div className="fy-sheet absolute inset-x-0 bottom-0 mx-auto flex max-h-[88dvh] w-full max-w-[560px] flex-col bg-white">
+          <div ref={filterDialog} tabIndex={-1} className="fy-sheet absolute inset-x-0 bottom-0 mx-auto flex max-h-[88dvh] w-full max-w-[560px] flex-col bg-white">
             <div className="fy-filter__head">
-              <span>Shop by</span>
+              <h2>Shop by</h2>
               <button type="button" onClick={() => setFiltersOpen(false)} aria-label="Close filters" className="-mr-3 grid h-11 w-11 place-items-center">
                 <X className="h-5 w-5" strokeWidth={1.8} />
               </button>
@@ -573,11 +571,11 @@ const FilterTag: React.FC<{ label: string; onRemove: () => void }> = ({ label, o
 );
 
 const EmptyState: React.FC<{ title: string; text: string; action: string; onAction: () => void }> = ({ title, text, action, onAction }) => (
-  <div className="mt-6 border border-rule px-6 py-12 text-center">
+  <Card className="mt-6 px-6 py-12 text-center">
     <h2 className="fy-display text-[26px]">{title}</h2>
     <p className="mx-auto mt-2 max-w-[48ch] text-[15px] leading-6 text-mute">{text}</p>
-    <button type="button" onClick={onAction} className="mt-6 min-h-12 bg-ink px-6 text-[13px] font-bold uppercase tracking-[0.08em] text-white">{action}</button>
-  </div>
+    <Button onClick={onAction} className="mt-6">{action}</Button>
+  </Card>
 );
 
 /**

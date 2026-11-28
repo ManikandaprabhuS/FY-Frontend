@@ -1,4 +1,5 @@
 import {useEffect,useRef,useState} from "react";
+import RefundRequestsPage from '../refund-requests/RefundRequestsPage';
 import {Download,Trash2,Search} from "lucide-react";
 import DataTable from "../../components/tables/DataTable";
 import PaginationControls from "../../components/ui/PaginationControls";
@@ -10,7 +11,8 @@ import {formatStorageBytes} from "../../utils/storage-size";
 import {showError,showLoading,showSuccess} from "../../utils/toast";
 import {getApiErrorMessage} from "../../services/api";
 const date=(s:string|null)=>s?new Date(s).toLocaleString("en-IN"):"-";
-export default function PhotoCleanupPage(){
+export default function PhotoCleanupPage(){const [tab,setTab]=useState('photos');return <div className="space-y-5"><div className="flex gap-3" role="tablist" aria-label="Cleanup type">{[['photos','Customer photos'],['refunds','Refund evidence']].map(([id,label])=><button key={id} role="tab" aria-selected={tab===id} className={'min-h-11 rounded-xl border px-4 py-2 font-bold '+(tab===id?'bg-black text-white':'')} onClick={()=>setTab(id)}>{label}</button>)}</div>{tab==='photos'?<OrderPhotoCleanup/>:<RefundRequestsPage evidence/>}</div>;}
+function OrderPhotoCleanup(){
  const [data,setData]=useState<CleanupPage>(),[page,setPage]=useState(1),[status,setStatus]=useState("all"),[search,setSearch]=useState(""),[term,setTerm]=useState(""),[from,setFrom]=useState(""),[to,setTo]=useState("");
  const [loading,setLoading]=useState(true),[error,setError]=useState(""),[revision,setRevision]=useState(0),[selected,setSelected]=useState<string[]>([]),[confirm,setConfirm]=useState<string[]>([]),[busy,setBusy]=useState(false),[failures,setFailures]=useState<string[]>([]);
  const lock=useRef(false),request=useRef(0);

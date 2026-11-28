@@ -15,6 +15,7 @@ import {useAuthStore} from "../../../store/authStore";
 import {removeCartPhotos,removeLocalPhoto} from "../../../services/local-photos";
 import OrderPhotoDownload from "../../../components/orders/OrderPhotoDownload";
 import type {OrderPhotoInfo} from "../../../services/order-photos.service";
+import {Card} from '../../../components/ui/system';
 const money=(n:number)=>"₹"+n.toLocaleString("en-IN",{minimumFractionDigits:2,maximumFractionDigits:2});
 export default function CheckoutOffers(){
  const navigate=useNavigate();
@@ -92,7 +93,7 @@ export default function CheckoutOffers(){
  };
 
  if(placed)return <OrderConfirmed order={placed} name={user?.name}/>;
- if(!items.length)return <div className="fy-co-emptynote"><p>Your cart is empty.</p><Link to="/products">Explore frames</Link></div>;
+ if(!items.length)return <Card className="fy-co-emptynote"><h1 className="fy-co__title">Checkout</h1><p>Your cart is empty.</p><Link to="/products">Explore frames</Link></Card>;
 
  const savedAddresses=quote?.addresses??[];
  const chosen=savedAddresses.find(a=>a.id===address);

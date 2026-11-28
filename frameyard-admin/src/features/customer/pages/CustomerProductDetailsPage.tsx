@@ -31,6 +31,7 @@ import type { Product, ProductVariant } from '../../../types';
 import { showError, showSuccess, showWarning } from '../../../utils/toast';
 import { useCustomerCommerce } from '../hooks/useCustomerCommerce';
 import '../styles/product-details.css';
+import {ErrorState} from '../../../components/ui/system';
 
 const uniqueValues = (values: Array<string | null | undefined>) => [...new Set(values.filter((value): value is string => Boolean(value)))];
 const formatPrice = (value: number) => `₹${value.toLocaleString('en-IN')}`;
@@ -238,11 +239,7 @@ const CustomerProductDetailsPage: React.FC = () => {
 
   if (!currentProduct) {
     return (
-      <div className="mx-auto my-16 max-w-xl border border-rule p-10 text-center">
-        <p className="fy-display text-[26px]">This frame couldn't load</p>
-        <p className="mt-2 text-[15px] text-mute">{error || 'Product not found.'}</p>
-        <Link to="/products" className="mt-6 inline-flex min-h-12 items-center bg-ink px-6 text-[14px] font-semibold text-white">Back to all frames</Link>
-      </div>
+      <ErrorState className="mx-auto my-16 max-w-xl" heading="h1" title="This frame couldn't load" message={error||'Product not found.'} onRetry={slug?()=>{void fetchProductById(slug,true);}:undefined} action={<Link to="/products" className="fy-ui-button" data-variant="secondary">Back to all frames</Link>}/>
     );
   }
 

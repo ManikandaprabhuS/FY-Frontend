@@ -1,6 +1,7 @@
 import React, { useEffect, useRef, useId } from 'react';
 import { X } from 'lucide-react';
 import { createPortal } from 'react-dom';
+let openModals=0,originalBodyOverflow='';
 
 interface ModalProps {
   isOpen: boolean;
@@ -12,6 +13,7 @@ interface ModalProps {
   className?: string;
   accessibleFocus?: boolean;
   headerIcon?: React.ReactNode;
+  headingLevel?: 'h2' | 'h3';
 }
 
 export const Modal: React.FC<ModalProps> = ({
@@ -24,6 +26,7 @@ export const Modal: React.FC<ModalProps> = ({
   className = '',
   accessibleFocus = false,
   headerIcon,
+  headingLevel = 'h3',
 }) => {
   const dialogRef=useRef<HTMLDivElement>(null);
   const titleId=useId();
@@ -46,14 +49,10 @@ export const Modal: React.FC<ModalProps> = ({
   },[isOpen,accessibleFocus]);
   // Disable body scroll when open
   useEffect(() => {
-    if (isOpen) {
-      document.body.style.overflow = 'hidden';
-    } else {
-      document.body.style.overflow = '';
-    }
-    return () => {
-      document.body.style.overflow = '';
-    };
+    if(!isOpen)return;
+    if(openModals++===0)originalBodyOverflow=document.body.style.overflow;
+    document.body.style.overflow='hidden';
+    return()=>{openModals=Math.max(0,openModals-1);if(!openModals)document.body.style.overflow=originalBodyOverflow;};
   }, [isOpen]);
 
   if (!isOpen) return null;
@@ -65,6 +64,7 @@ export const Modal: React.FC<ModalProps> = ({
     xl: 'max-w-5xl',
   }[size];
 
+  const Title = headingLevel;
   const content = (
     <div className="fixed inset-0 z-[80] flex items-center justify-center p-3 sm:p-4 overflow-x-hidden overflow-y-auto">
       {/* Backdrop */}
@@ -77,7 +77,7 @@ export const Modal: React.FC<ModalProps> = ({
       <div ref={dialogRef} role="dialog" aria-modal="true" aria-label={title} aria-labelledby={accessibleFocus?titleId:undefined} className={`relative w-full max-h-[calc(100vh-1.5rem)] bg-surface-container-lowest border border-outline-variant rounded-xl shadow-2xl z-10 overflow-hidden transform transition-all duration-300 ${sizeClasses} ${className}`}>
         {/* Header */}
         <div className="flex items-center justify-between p-5 border-b border-outline-variant bg-surface-container-low">
-          <h3 id={titleId} className="text-base font-bold text-on-surface">{headerIcon}{title}</h3>
+          <Title id={titleId} className="text-base font-bold text-on-surface">{headerIcon}{title}</Title>
           <button 
             onClick={onClose}
             aria-label="Close dialog"
