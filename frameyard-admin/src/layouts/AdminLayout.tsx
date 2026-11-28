@@ -1,4 +1,6 @@
 import React, { useState, useEffect } from 'react';
+import {refundRequestsService,REFUNDS_CHANGED} from '../services/refund-requests.service';
+import {NOTIFICATIONS_CHANGED} from '../services/notification-realtime';
 import { useNotificationStore } from '../store/notificationStore';
 import NotificationOrderText from '../components/ui/NotificationOrderText';
 import { Outlet, Link, useLocation, useNavigate } from 'react-router-dom';
@@ -40,6 +42,8 @@ export const AdminLayout: React.FC = () => {
   const location = useLocation();
   const navigate = useNavigate();
   const { user, logout } = useAuth();
+  const [refundPending,setRefundPending]=useState(0);
+  useEffect(()=>{if(!user?.id||!['ADMIN','EMPLOYEE'].includes(user.role))return;let active=true;let timer:ReturnType<typeof setTimeout>;const refresh=()=>{clearTimeout(timer);timer=setTimeout(()=>{void refundRequestsService.list({limit:1}).then(data=>{if(active)setRefundPending((data.summary.REQUESTED??0)+(data.summary.UNDER_REVIEW??0));}).catch(()=>undefined);},200);};refresh();window.addEventListener(REFUNDS_CHANGED,refresh);window.addEventListener(NOTIFICATIONS_CHANGED,refresh);return()=>{active=false;clearTimeout(timer);window.removeEventListener(REFUNDS_CHANGED,refresh);window.removeEventListener(NOTIFICATIONS_CHANGED,refresh);};},[user?.id,user?.role]);
   const { notifications, toggleNotificationRead } = useNotifications(true);
   const avatarInitial = user?.name?.charAt(0) || 'U';
 
@@ -66,6 +70,7 @@ export const AdminLayout: React.FC = () => {
     { name: 'Overview', path: '/admin/overview', icon: LayoutDashboard },
     { name: 'Products', path: '/admin/products', icon: Package },
     { name: 'Orders', path: '/admin/orders', icon: ShoppingCart },
+    { name: 'Refund Requests', path: '/admin/refund-requests', icon: XCircle },
     { name: 'Customers', path: '/admin/customers', icon: Users },
     { name: 'Wishlists', path: '/admin/wishlists', icon: Heart },
     { name: 'Reviews & Ratings', path: '/admin/reviews', icon: Star },
@@ -201,6 +206,7 @@ export const AdminLayout: React.FC = () => {
               >
                 <Icon className={`w-[18px] h-[18px] ${isActive ? 'text-primary' : 'text-secondary'}`} />
                 <span>{link.name}</span>
+                {link.name==='Refund Requests'&&refundPending>0&&<span aria-label={refundPending+' pending refund requests'} className="ml-auto rounded-full bg-primary/10 px-2 py-1 text-xs font-bold">{refundPending}</span>}
                 {link.name === 'Notifications' && unreadCount > 0 && (
                   <span className="ml-auto w-5 h-5 bg-error text-on-error text-[10px] font-bold rounded-full flex items-center justify-center">
                     {unreadCount}

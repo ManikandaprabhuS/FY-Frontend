@@ -1,0 +1,10 @@
+import {createRoot} from 'react-dom/client';
+import {MemoryRouter,Route,Routes} from 'react-router-dom';
+import {Toaster} from 'react-hot-toast';
+import '../../src/index.css';
+import CustomerRefundSection from '../../src/components/refunds/CustomerRefundSection';
+import RefundRequestsPage from '../../src/pages/refund-requests/RefundRequestsPage';
+import PhotoCleanupPage from '../../src/pages/photo-cleanup/PhotoCleanupPage';
+const mode=new URLSearchParams(location.search).get('mode');
+const page=mode==='customer'?<CustomerRefundSection orderId="11111111-1111-4111-8111-111111111111" items={[{id:'22222222-2222-4222-8222-222222222222',name:'Dummy Test Frame'}]}/>:mode==='cleanup'?<PhotoCleanupPage/>:<RefundRequestsPage/>;
+createRoot(document.getElementById('root')!).render(<MemoryRouter initialEntries={['/admin/refund-requests']}><main className="min-h-screen bg-background p-4 text-on-background sm:p-8"><Routes><Route path="*" element={page}/></Routes></main><Toaster/></MemoryRouter>);

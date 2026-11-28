@@ -1,6 +1,7 @@
 import React, { useEffect, useRef, useId } from 'react';
 import { X } from 'lucide-react';
 import { createPortal } from 'react-dom';
+let openModals=0,originalBodyOverflow='';
 
 interface ModalProps {
   isOpen: boolean;
@@ -48,14 +49,10 @@ export const Modal: React.FC<ModalProps> = ({
   },[isOpen,accessibleFocus]);
   // Disable body scroll when open
   useEffect(() => {
-    if (isOpen) {
-      document.body.style.overflow = 'hidden';
-    } else {
-      document.body.style.overflow = '';
-    }
-    return () => {
-      document.body.style.overflow = '';
-    };
+    if(!isOpen)return;
+    if(openModals++===0)originalBodyOverflow=document.body.style.overflow;
+    document.body.style.overflow='hidden';
+    return()=>{openModals=Math.max(0,openModals-1);if(!openModals)document.body.style.overflow=originalBodyOverflow;};
   }, [isOpen]);
 
   if (!isOpen) return null;

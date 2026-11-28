@@ -1,0 +1,27 @@
+{
+  "method": "Underlying screenshot pixels sampled at 375px, text temporarily hidden; text-shadow excluded, conservative background range, not all possible uploaded images/video frames",
+  "results": [
+    {
+      "selector": ".fy-offer-banner__heading",
+      "color": "rgb(16, 16, 16)",
+      "size": "24px",
+      "shadow": "rgba(255, 255, 255, 0.6) 0px 1px 8px",
+      "text": "Flat 5% Off",
+      "min": 1.0003317074391882,
+      "median": 12.768539142144075,
+      "max": 17.916972702854164,
+      "samples": 1575
+    },
+    {
+      "selector": ".fy-offer-banner__subtext",
+      "color": "rgb(16, 16, 16)",
+      "size": "12px",
+      "shadow": "rgba(255, 255, 255, 0.6) 0px 1px 8px",
+      "text": "On your first order",
+      "min": 1.1691996241841889,
+      "median": 12.225117650708729,
+      "max": 17.817517700688903,
+      "samples": 1008
+    }
+  ]
+}

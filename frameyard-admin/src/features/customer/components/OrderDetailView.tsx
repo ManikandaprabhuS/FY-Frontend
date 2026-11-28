@@ -1,4 +1,5 @@
 import type { CSSProperties } from "react";
+import CustomerRefundSection from '../../../components/refunds/CustomerRefundSection';
 import { CircleCheck, Clock, Info, MapPin, Package, PackageCheck, Truck, Wallet, XCircle } from "lucide-react";
 
 import { useOrderFlow } from "../../../store/orderFlowStore";
@@ -101,6 +102,7 @@ const OrderDetailView = ({ order, onChanged }: { order: Order; onChanged: (order
       </section>
 
       <div className="fy-oh-photo"><OrderPhotoDownload order={order} /></div>
+      <CustomerRefundSection key={order.id} orderId={order.id} items={order.orderItems.map(item=>({id:item.id,name:item.productName}))}/>
 
       <footer className="fy-oh-detail__foot">
         {cancelClosed ? (

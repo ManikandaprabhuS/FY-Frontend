@@ -3,6 +3,7 @@ import { Modal } from './Modal';
 import { AlertTriangle } from 'lucide-react';
 
 interface ConfirmDialogProps {
+  accessibleFocus?: boolean;
   isOpen: boolean;
   onClose: () => void;
   onConfirm: () => void;
@@ -14,6 +15,7 @@ interface ConfirmDialogProps {
 }
 
 export const ConfirmDialog: React.FC<ConfirmDialogProps> = ({
+  accessibleFocus = false,
   isOpen,
   onClose,
   onConfirm,
@@ -50,7 +52,7 @@ export const ConfirmDialog: React.FC<ConfirmDialogProps> = ({
   );
 
   return (
-    <Modal isOpen={isOpen} onClose={onClose} title={title} footer={footer} size="sm">
+    <Modal isOpen={isOpen} onClose={onClose} title={title} footer={footer} size="sm" accessibleFocus={accessibleFocus}>
       <div className="flex items-start gap-4">
         <div className={`p-2 rounded-full ${
           type === 'danger' ? 'bg-red-100 text-red-600' : 'bg-amber-100 text-amber-600'

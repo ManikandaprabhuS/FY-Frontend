@@ -19,6 +19,7 @@ type BackendOrderItem = {
 };
 
 type BackendOrder = import('../types').OrderRefundFields & {
+  deliveredAt?:string|null;refundedAmount?:string|number;completedReturnRefund?:string|number;refundRequests?:Array<{id:string;status:string}>;
   customerPhotoAllowed?:boolean;
   photoId?: string|null; photoFileName?: string|null; photoSizeBytes?: number|null;
   photoDeleted?:boolean;photoDeletedAt?:string|null;photoDeletedBy?:string|null;
@@ -111,6 +112,7 @@ const historyFrom=(value:unknown):NonNullable<Order["statusHistory"]>=>Array.isA
  return[{status:e.status,changedAt:e.changedAt,changedBy:{id:by.id,role:by.role},...(typeof e.note==="string"?{note:e.note}:{}),...(typeof e.previousStatus==="string"?{previousStatus:e.previousStatus}:{})}];
 }):[];
 export const normalizeOrder = (order: BackendOrder): Order => ({
+  deliveredAt:order.deliveredAt,refundedAmount:Number(order.refundedAmount??0),completedReturnRefund:Number(order.completedReturnRefund??0),refundRequests:order.refundRequests??[],
   customerPhotoAllowed:order.customerPhotoAllowed!==false,
   photoId:order.photoId,photoFileName:order.photoFileName,photoSizeBytes:order.photoSizeBytes,photoDeleted:order.photoDeleted,photoDeletedAt:order.photoDeletedAt,photoDeletedBy:order.photoDeletedBy,
   statusHistory:historyFrom(order.statusHistory),

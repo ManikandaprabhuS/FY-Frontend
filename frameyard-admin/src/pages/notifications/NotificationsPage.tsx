@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
 import CustomerNotificationsPage from './CustomerNotificationsPage';
 import NotificationOrderText from '../../components/ui/NotificationOrderText';
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import axios from 'axios';
 import { notificationService } from '../../services/notification.service';
 import { NOTIFICATIONS_CHANGED } from '../../services/notification-realtime';
@@ -22,6 +22,7 @@ const AdminNotificationsPage: React.FC = () => {
   const [pagination, setPagination] = useState<Pagination>({ page: 1, limit: 20, total: 0, totalPages: 0 });
   const [summary, setSummary] = useState({ totalCount: 0, unreadCount: 0, readCount: 0 });
   const [filter, setFilter] = useState<'all' | 'read' | 'unread'>('all');
+  const loadedQuery = useRef<string | null>(null);
   useEffect(() => {
     const changed = () => setRevision(value => value + 1);
     window.addEventListener(NOTIFICATIONS_CHANGED, changed);
@@ -37,10 +38,13 @@ const AdminNotificationsPage: React.FC = () => {
   useEffect(() => {
     let active = true;
     const load = async () => {
-      setLoading(true);
+      // Realtime reconciliation must not hide an already-rendered page.
+      // A different page/filter still uses the existing loading state.
+      const queryKey = `${page}:${filter}`;
+      if (loadedQuery.current !== queryKey) setLoading(true);
       try {
         const data = await notificationService.listPage(page, filter === 'all' ? undefined : filter === 'read');
-        if (active) { useNotificationStore.getState().ingestPage(data.notifications, data.summary.unreadCount); setNotifications(data.notifications); setPagination(data.pagination); setSummary(data.summary); setError(''); }
+        if (active) { loadedQuery.current = queryKey; useNotificationStore.getState().ingestPage(data.notifications, data.summary.unreadCount); setNotifications(data.notifications); setPagination(data.pagination); setSummary(data.summary); setError(''); }
       } catch (failure) {
         if (active) setError(axios.isAxiosError(failure) ? failure.response?.data?.error?.message ?? 'Could not load notifications.' : 'Could not load notifications.');
       } finally { if (active) setLoading(false); }

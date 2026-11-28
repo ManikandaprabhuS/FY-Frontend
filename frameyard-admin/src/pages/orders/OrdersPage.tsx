@@ -1,4 +1,5 @@
 import RefundStatusSummary from "../../components/orders/RefundStatusSummary";
+import AdminOrderRefundSummary from '../../components/refunds/AdminOrderRefundSummary';
 import RefundControls from "../../components/orders/RefundControls";
 import OrderPhotoDownload from "../../components/orders/OrderPhotoDownload";
 import OrderOfferDetails from "../../components/ui/OrderOfferDetails";
@@ -325,6 +326,7 @@ export const OrdersPage: React.FC = () => {
                 className="cursor-pointer px-6 py-4 font-semibold text-primary hover:underline"
               >
                 {order.orderNumber}
+                {order.refundRequests?.some(request=>['REQUESTED','UNDER_REVIEW','APPROVED'].includes(request.status))&&<span className="mt-1 block text-xs font-semibold text-amber-800">Return requested</span>}
               </td>
               <td className="px-6 py-4">
                 <OrderCustomer name={getCustomerName(order)} email={getCustomerEmail(order)} address={getCustomerAddress(order)} customerId={order.userId}/>
@@ -358,6 +360,7 @@ export const OrdersPage: React.FC = () => {
                     className="text-left text-xs font-bold text-primary hover:underline"
                   >
                     {order.orderNumber}
+                {order.refundRequests?.some(request=>['REQUESTED','UNDER_REVIEW','APPROVED'].includes(request.status))&&<span className="mt-1 block text-xs font-semibold text-amber-800">Return requested</span>}
                   </button>
                 </div>
                 <StatusBadge status={order.orderStatus} disabled={!flow||statusBusy.includes(order.id)} options={[order.orderStatus,...(flow?.transitions[order.orderStatus]??[])]} label={`Order status for ${order.orderNumber}`} onStatusChange={status => handleStatusChange(order.id, status as OrderStatus)} />
@@ -531,6 +534,7 @@ export const OrdersPage: React.FC = () => {
             <div className="fy-order-details__bottom">
             <RefundControls order={selectedOrder} onChanged={updated=>{setSelectedOrder(updated);void fetchOrders(useOrderStore.getState().lastQuery,{silent:true});}}/>
             <OrderPhotoDownload order={selectedOrder} admin />
+            <AdminOrderRefundSummary order={selectedOrder}/>
             </div>
             {selectedOrder.orderStatus==="CANCELLED"&&<p className="fy-order-details__cancel"><Info size={20} aria-hidden="true"/><span>Excluded from revenue{selectedOrder.cancelledAt?" · Cancelled "+new Date(selectedOrder.cancelledAt).toLocaleString("en-IN"):""}{selectedOrder.cancelledBy?' · Cancelled by '+(selectedOrder.cancelledBy==='admin'?'store':'customer'):''}{selectedOrder.cancellationReason?" · "+selectedOrder.cancellationReason:""}</span></p>}
           </div>
