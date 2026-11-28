@@ -121,7 +121,7 @@ const Footer: React.FC = () => {
                   disabled={submitting}
                   aria-invalid={message?.type === 'error'}
                   aria-describedby={message ? 'footer-newsletter-message' : undefined}
-                  className="min-h-12 w-full rounded-xl border border-white/15 bg-white/8 px-4 text-sm text-white outline-none transition placeholder:text-white/35 focus:border-[#c07d42] focus:bg-white/12 focus:ring-4 focus:ring-[#c07d42]/15"
+                  className="min-h-12 w-full rounded-xl border border-white/15 bg-white/8 px-4 text-sm text-white outline-none transition placeholder:text-white/70 focus:border-[#c07d42] focus:bg-white/12 focus:ring-4 focus:ring-[#c07d42]/15"
                 />
                 <button
                   type="submit"
@@ -150,7 +150,7 @@ const Footer: React.FC = () => {
                       href={link.href}
                       target="_blank"
                       rel="noreferrer"
-                      className="flex h-12 w-12 items-center justify-center rounded-full border border-white/15 bg-white/8 text-white transition hover:scale-110 hover:border-[#c07d42] hover:bg-[#c07d42] hover:shadow-[0_16px_36px_rgba(192,125,66,0.24)]"
+                      className="flex h-12 w-12 items-center justify-center rounded-full border border-white/15 bg-white/8 text-white transition hover:scale-110 hover:border-white hover:bg-white/15"
                       aria-label={`Follow FrameYaad on ${link.name}`}
                     >
                       <Icon className="h-5 w-5" aria-hidden="true" />
@@ -167,11 +167,11 @@ const Footer: React.FC = () => {
                   const Icon = item.icon;
                   return (
                     <div key={item.label} className="flex items-start gap-3">
-                      <span className="mt-0.5 flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-white/8 text-[#c07d42]">
+                      <span className="mt-0.5 flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-white/8 text-white/90">
                         <Icon className="h-4 w-4" aria-hidden="true" />
                       </span>
                       <div>
-                        <p className="text-xs font-black uppercase tracking-[0.18em] text-white/35">{item.label}</p>
+                        <p className="text-xs font-black uppercase tracking-[0.18em] text-white/70">{item.label}</p>
                         <p className="mt-1 text-sm leading-6 text-white/75">{item.value}</p>
                       </div>
                     </div>

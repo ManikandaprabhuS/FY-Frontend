@@ -12,7 +12,7 @@ const CustomerHomePage: React.FC = () => {
   }, [fetchProducts]);
 
   return (
-    <div className="bg-white text-black">
+    <div className="fy-core fy-core--home bg-white text-black">
       <HomepageOfferBanner />
       <FrameCollectionsSection />
       <PhotoToFrameSection />

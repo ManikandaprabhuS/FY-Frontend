@@ -71,7 +71,7 @@ const FrameCollectionsSection: React.FC = () => {
   return (
     <section className="fy-col mx-auto w-full max-w-[1440px] px-5 pb-8 pt-8 sm:px-8 sm:pb-10 sm:pt-10 lg:px-10 lg:pb-12 lg:pt-12" aria-labelledby="fy-collections-title">
       <div className="text-center">
-        <h2 id="fy-collections-title" className="fy-col__title">Meet our frame collection</h2>
+        <h1 id="fy-collections-title" className="fy-col__title">Meet our frame collection</h1>
         <p className="fy-col__lead">Every memory deserves the right edge.</p>
       </div>
 

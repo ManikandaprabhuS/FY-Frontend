@@ -1,0 +1,422 @@
+[
+  {
+    "name": "home",
+    "apiRequestsIdentical": true,
+    "beforeRequests": 4,
+    "afterRequests": 4,
+    "beforeOnly": [],
+    "afterOnly": [],
+    "viewports": [
+      {
+        "width": 375,
+        "beforeAxeRules": 1,
+        "afterAxeRules": 0,
+        "overflow": false,
+        "h1": 1,
+        "errors": []
+      },
+      {
+        "width": 768,
+        "beforeAxeRules": 0,
+        "afterAxeRules": 0,
+        "overflow": false,
+        "h1": 1,
+        "errors": []
+      },
+      {
+        "width": 1024,
+        "beforeAxeRules": 0,
+        "afterAxeRules": 0,
+        "overflow": false,
+        "h1": 1,
+        "errors": []
+      },
+      {
+        "width": 1440,
+        "beforeAxeRules": 2,
+        "afterAxeRules": 0,
+        "overflow": false,
+        "h1": 1,
+        "errors": []
+      }
+    ]
+  },
+  {
+    "name": "collections",
+    "apiRequestsIdentical": true,
+    "beforeRequests": 3,
+    "afterRequests": 3,
+    "beforeOnly": [],
+    "afterOnly": [],
+    "viewports": [
+      {
+        "width": 375,
+        "beforeAxeRules": 1,
+        "afterAxeRules": 0,
+        "overflow": false,
+        "h1": 1,
+        "errors": []
+      },
+      {
+        "width": 768,
+        "beforeAxeRules": 0,
+        "afterAxeRules": 0,
+        "overflow": false,
+        "h1": 1,
+        "errors": []
+      },
+      {
+        "width": 1024,
+        "beforeAxeRules": 0,
+        "afterAxeRules": 0,
+        "overflow": false,
+        "h1": 1,
+        "errors": []
+      },
+      {
+        "width": 1440,
+        "beforeAxeRules": 2,
+        "afterAxeRules": 0,
+        "overflow": false,
+        "h1": 1,
+        "errors": []
+      }
+    ]
+  },
+  {
+    "name": "classic",
+    "apiRequestsIdentical": true,
+    "beforeRequests": 2,
+    "afterRequests": 2,
+    "beforeOnly": [],
+    "afterOnly": [],
+    "viewports": [
+      {
+        "width": 375,
+        "beforeAxeRules": 1,
+        "afterAxeRules": 0,
+        "overflow": false,
+        "h1": 1,
+        "errors": []
+      },
+      {
+        "width": 768,
+        "beforeAxeRules": 0,
+        "afterAxeRules": 0,
+        "overflow": false,
+        "h1": 1,
+        "errors": []
+      },
+      {
+        "width": 1024,
+        "beforeAxeRules": 0,
+        "afterAxeRules": 0,
+        "overflow": false,
+        "h1": 1,
+        "errors": []
+      },
+      {
+        "width": 1440,
+        "beforeAxeRules": 2,
+        "afterAxeRules": 0,
+        "overflow": false,
+        "h1": 1,
+        "errors": []
+      }
+    ]
+  },
+  {
+    "name": "metal",
+    "apiRequestsIdentical": true,
+    "beforeRequests": 4,
+    "afterRequests": 4,
+    "beforeOnly": [],
+    "afterOnly": [],
+    "viewports": [
+      {
+        "width": 375,
+        "beforeAxeRules": 1,
+        "afterAxeRules": 0,
+        "overflow": false,
+        "h1": 1,
+        "errors": []
+      },
+      {
+        "width": 768,
+        "beforeAxeRules": 0,
+        "afterAxeRules": 0,
+        "overflow": false,
+        "h1": 1,
+        "errors": []
+      },
+      {
+        "width": 1024,
+        "beforeAxeRules": 0,
+        "afterAxeRules": 0,
+        "overflow": false,
+        "h1": 1,
+        "errors": []
+      },
+      {
+        "width": 1440,
+        "beforeAxeRules": 2,
+        "afterAxeRules": 0,
+        "overflow": false,
+        "h1": 1,
+        "errors": []
+      }
+    ]
+  },
+  {
+    "name": "wooden",
+    "apiRequestsIdentical": true,
+    "beforeRequests": 4,
+    "afterRequests": 4,
+    "beforeOnly": [],
+    "afterOnly": [],
+    "viewports": [
+      {
+        "width": 375,
+        "beforeAxeRules": 1,
+        "afterAxeRules": 0,
+        "overflow": false,
+        "h1": 1,
+        "errors": []
+      },
+      {
+        "width": 768,
+        "beforeAxeRules": 0,
+        "afterAxeRules": 0,
+        "overflow": false,
+        "h1": 1,
+        "errors": []
+      },
+      {
+        "width": 1024,
+        "beforeAxeRules": 0,
+        "afterAxeRules": 0,
+        "overflow": false,
+        "h1": 1,
+        "errors": []
+      },
+      {
+        "width": 1440,
+        "beforeAxeRules": 2,
+        "afterAxeRules": 0,
+        "overflow": false,
+        "h1": 1,
+        "errors": []
+      }
+    ]
+  },
+  {
+    "name": "premium",
+    "apiRequestsIdentical": true,
+    "beforeRequests": 2,
+    "afterRequests": 2,
+    "beforeOnly": [],
+    "afterOnly": [],
+    "viewports": [
+      {
+        "width": 375,
+        "beforeAxeRules": 1,
+        "afterAxeRules": 0,
+        "overflow": false,
+        "h1": 1,
+        "errors": []
+      },
+      {
+        "width": 768,
+        "beforeAxeRules": 0,
+        "afterAxeRules": 0,
+        "overflow": false,
+        "h1": 1,
+        "errors": []
+      },
+      {
+        "width": 1024,
+        "beforeAxeRules": 0,
+        "afterAxeRules": 0,
+        "overflow": false,
+        "h1": 1,
+        "errors": []
+      },
+      {
+        "width": 1440,
+        "beforeAxeRules": 2,
+        "afterAxeRules": 0,
+        "overflow": false,
+        "h1": 1,
+        "errors": []
+      }
+    ]
+  },
+  {
+    "name": "arts",
+    "apiRequestsIdentical": true,
+    "beforeRequests": 2,
+    "afterRequests": 2,
+    "beforeOnly": [],
+    "afterOnly": [],
+    "viewports": [
+      {
+        "width": 375,
+        "beforeAxeRules": 1,
+        "afterAxeRules": 0,
+        "overflow": false,
+        "h1": 1,
+        "errors": []
+      },
+      {
+        "width": 768,
+        "beforeAxeRules": 0,
+        "afterAxeRules": 0,
+        "overflow": false,
+        "h1": 1,
+        "errors": []
+      },
+      {
+        "width": 1024,
+        "beforeAxeRules": 0,
+        "afterAxeRules": 0,
+        "overflow": false,
+        "h1": 1,
+        "errors": []
+      },
+      {
+        "width": 1440,
+        "beforeAxeRules": 1,
+        "afterAxeRules": 0,
+        "overflow": false,
+        "h1": 1,
+        "errors": []
+      }
+    ]
+  },
+  {
+    "name": "product",
+    "apiRequestsIdentical": true,
+    "beforeRequests": 7,
+    "afterRequests": 7,
+    "beforeOnly": [],
+    "afterOnly": [],
+    "viewports": [
+      {
+        "width": 375,
+        "beforeAxeRules": 1,
+        "afterAxeRules": 0,
+        "overflow": false,
+        "h1": 1,
+        "errors": []
+      },
+      {
+        "width": 768,
+        "beforeAxeRules": 0,
+        "afterAxeRules": 0,
+        "overflow": false,
+        "h1": 1,
+        "errors": []
+      },
+      {
+        "width": 1024,
+        "beforeAxeRules": 0,
+        "afterAxeRules": 0,
+        "overflow": false,
+        "h1": 1,
+        "errors": []
+      },
+      {
+        "width": 1440,
+        "beforeAxeRules": 1,
+        "afterAxeRules": 0,
+        "overflow": false,
+        "h1": 1,
+        "errors": []
+      }
+    ]
+  },
+  {
+    "name": "cart",
+    "apiRequestsIdentical": true,
+    "beforeRequests": 1,
+    "afterRequests": 1,
+    "beforeOnly": [],
+    "afterOnly": [],
+    "viewports": [
+      {
+        "width": 375,
+        "beforeAxeRules": 1,
+        "afterAxeRules": 0,
+        "overflow": false,
+        "h1": 1,
+        "errors": []
+      },
+      {
+        "width": 768,
+        "beforeAxeRules": 0,
+        "afterAxeRules": 0,
+        "overflow": false,
+        "h1": 1,
+        "errors": []
+      },
+      {
+        "width": 1024,
+        "beforeAxeRules": 0,
+        "afterAxeRules": 0,
+        "overflow": false,
+        "h1": 1,
+        "errors": []
+      },
+      {
+        "width": 1440,
+        "beforeAxeRules": 1,
+        "afterAxeRules": 0,
+        "overflow": false,
+        "h1": 1,
+        "errors": []
+      }
+    ]
+  },
+  {
+    "name": "checkout",
+    "apiRequestsIdentical": true,
+    "beforeRequests": 8,
+    "afterRequests": 8,
+    "beforeOnly": [],
+    "afterOnly": [],
+    "viewports": [
+      {
+        "width": 375,
+        "beforeAxeRules": 2,
+        "afterAxeRules": 0,
+        "overflow": false,
+        "h1": 1,
+        "errors": []
+      },
+      {
+        "width": 768,
+        "beforeAxeRules": 0,
+        "afterAxeRules": 0,
+        "overflow": false,
+        "h1": 1,
+        "errors": []
+      },
+      {
+        "width": 1024,
+        "beforeAxeRules": 0,
+        "afterAxeRules": 0,
+        "overflow": false,
+        "h1": 1,
+        "errors": []
+      },
+      {
+        "width": 1440,
+        "beforeAxeRules": 2,
+        "afterAxeRules": 0,
+        "overflow": false,
+        "h1": 1,
+        "errors": []
+      }
+    ]
+  }
+]

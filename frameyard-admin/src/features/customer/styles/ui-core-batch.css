@@ -1,0 +1,51 @@
+/* Batch 1 only: customer core surfaces and shared storefront chrome.
+   Account/orders and admin page adoption are deliberately left for review batches. */
+.fy-store :is(.fy-core,.fy-bag,.fy-co,.fy-pdp){font-family:var(--fy-font-family);color:var(--fy-color-ink)}
+.fy-store :is(.fy-core,.fy-bag,.fy-co,.fy-pdp) :is(p,label){font-size:var(--fy-type-body);line-height:var(--fy-leading-body)}
+.fy-store :is(.fy-core,.fy-bag,.fy-co,.fy-pdp) :is(button,input:not([type=file]),select,textarea){font-size:var(--fy-type-body)}
+.fy-store :is(.fy-core,.fy-bag,.fy-co,.fy-pdp) button{min-height:var(--fy-control-height);min-width:var(--fy-control-height)}
+.fy-store :is(.fy-core,.fy-bag,.fy-co,.fy-pdp) :is(button,a,input,select,textarea):focus-visible{outline:var(--fy-focus-width) solid var(--fy-color-focus);outline-offset:var(--fy-focus-offset)}
+.fy-store :is(.fy-bag__title,.fy-co__title,.fy-pdp__title,.fy-empty__title){font-size:var(--fy-type-h1);line-height:var(--fy-leading-heading);font-weight:var(--fy-weight-bold)}
+.fy-store .fy-col{--fy-collection-card-title-size:var(--fy-type-collection-title)}
+.fy-store .fy-col__title{font-size:var(--fy-type-display);line-height:var(--fy-leading-heading)}
+.fy-store .fy-col__lead{font-size:var(--fy-type-body);color:var(--fy-color-muted)}
+.fy-store .fy-col__bar{gap:var(--fy-space-2);padding:var(--fy-space-3) var(--fy-space-4);background:var(--fy-color-surface-subtle)}
+.fy-store .fy-col__name{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;color:var(--fy-color-ink)}
+.fy-store .fy-col__shop{min-height:var(--fy-control-height);padding-inline:var(--fy-space-3);font-size:var(--fy-type-small)}
+.fy-store .fy-core--catalog .fy-shop-hero__title{font-size:var(--fy-type-display);line-height:var(--fy-leading-heading)}
+.fy-store .fy-core--catalog :is(.fy-shop-tab,.fy-filter-open,.fy-check,.fy-filter__title){font-size:var(--fy-type-body)}
+.fy-store .fy-core--catalog .fy-shop-tab{color:var(--fy-color-muted)}
+.fy-store .fy-core--catalog .fy-shop-tab[aria-selected=true]{color:var(--fy-color-ink)}
+.fy-store .fy-core--catalog .fy-filter__head h2{font-size:var(--fy-type-body);font-weight:var(--fy-weight-semibold);line-height:var(--fy-leading-body)}
+.fy-store .fy-core--catalog :is(.fy-filter,.fy-filter__group){padding:var(--fy-space-4)}
+.fy-store .fy-core--catalog .fy-filter__group+.fy-filter__group{margin-top:var(--fy-space-4)}
+.fy-store .fy-core--catalog .fy-sheet{border-radius:var(--fy-radius-dialog) var(--fy-radius-dialog) 0 0;box-shadow:var(--fy-shadow-dialog)}
+.fy-store .fy-core--catalog .fy-page{min-height:var(--fy-control-height);min-width:var(--fy-control-height);border-radius:var(--fy-radius-control)}
+.fy-store .fy-core--catalog .fy-card{border:var(--fy-border-width) solid var(--fy-color-border);border-radius:var(--fy-radius-card);overflow:hidden;background:var(--fy-color-surface);box-shadow:var(--fy-shadow-card)}
+.fy-store .fy-core--catalog .fy-card__body{padding:var(--fy-space-4)}
+.fy-store .fy-core--catalog :is(.fy-card__material,.fy-card__name){color:var(--fy-color-ink)}
+.fy-store .fy-core--catalog .fy-ui-card p{color:var(--fy-color-muted)}
+.fy-store :is(.fy-pdp__text,.fy-empty__lede,.fy-bag__count){font-size:var(--fy-type-body);line-height:var(--fy-leading-body);color:var(--fy-color-muted);max-width:var(--fy-prose-width)}
+.fy-store .fy-pdp__trust-item{font-size:var(--fy-type-small);color:var(--fy-color-muted)}
+.fy-store :is(.fy-core--home .fy-story__num,.fy-core--home .fy-story__step-title){color:var(--fy-color-muted)}
+.fy-store :is(.fy-core--home .fy-story__dim,.fy-pdp .fy-studio__dim)>span{font-size:var(--fy-type-small);color:var(--fy-color-muted)}
+.fy-store :is(.fy-pdp__crumbs,.fy-pdp__rating-link){font-size:var(--fy-type-small)}
+.fy-store .fy-gallery__stage{--thumbs-h:var(--fy-control-height);border-radius:var(--fy-radius-card)}
+.fy-store .fy-co{--co-paper:var(--fy-color-surface);--co-tint:var(--fy-color-surface-subtle);--co-wash:var(--fy-color-canvas);--co-rule:var(--fy-color-border);--co-edge:var(--fy-color-control-border);--co-mute:var(--fy-color-muted);--co-error:var(--fy-color-error)}
+.fy-store .fy-co-sheet{border:var(--fy-border-width) solid var(--fy-color-border);border-radius:var(--fy-radius-card);padding:var(--fy-space-4);box-shadow:var(--fy-shadow-card)}
+.fy-store .fy-co .fy-field label{font-size:var(--fy-type-body);line-height:var(--fy-leading-body);margin-bottom:var(--fy-space-2);color:var(--fy-color-ink)}
+.fy-store .fy-co .fy-field input{min-height:var(--fy-control-height);border-radius:var(--fy-radius-control);border-color:var(--fy-color-control-border);padding:var(--fy-space-3);font-size:var(--fy-type-body)}
+.fy-store .fy-co .fy-field[data-invalid] input{border-color:var(--fy-color-error)}
+.fy-store .fy-co input::placeholder{color:var(--fy-color-placeholder);opacity:1}
+.fy-store .fy-co-emptynote{margin:var(--fy-space-8) auto;max-width:min(var(--fy-prose-width),calc(100% - var(--fy-space-8)));display:grid;gap:var(--fy-space-4)}
+.fy-store .fy-co-emptynote p{font-size:var(--fy-type-body);line-height:var(--fy-leading-body)}
+.fy-store .fy-co-emptynote a{display:inline-flex;align-items:center;justify-content:center;min-height:var(--fy-control-height);margin:0;font-size:var(--fy-type-body)}
+.fy-store .fy-core--home :is(.fy-offer-banner__subtext,.fy-banner-slider .fy-contact-banner__copy p){font-size:var(--fy-type-body);line-height:var(--fy-leading-body)}
+.fy-store .fy-core--home .fy-offer-banner--image .fy-offer-banner__copy>:not(a){text-shadow:var(--fy-shadow-image-text)}
+.fy-store .fy-core--home :is(.fy-offer-banner__shop,.fy-banner-slider__contact-cta){font-size:var(--fy-type-small);min-height:var(--fy-control-height)}
+.fy-store .fy-core--home .fy-banner-slider .fy-contact-banner__copy :is(h2,h3){font-size:var(--fy-type-h3);line-height:var(--fy-leading-heading)}
+.fy-store footer :focus-visible{outline-color:var(--fy-color-on-action)}
+.fy-store footer p{color:var(--fy-color-muted-inverse)}
+.fy-store footer :is(a,input,button){font-size:var(--fy-type-body);min-height:var(--fy-control-height)}
+.fy-store footer a{display:inline-flex;align-items:center}
+@media(prefers-reduced-motion:reduce){.fy-store :is(.fy-core,.fy-bag,.fy-co,.fy-pdp) :is(.animate-pulse,.fy-ui-skeleton){animation:none}.fy-store :is(.fy-core,.fy-bag,.fy-co,.fy-pdp) :is(button,a,input,select,textarea){transition:none}}

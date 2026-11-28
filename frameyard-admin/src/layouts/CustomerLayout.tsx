@@ -9,6 +9,7 @@ import MobileDock from '../features/customer/components/MobileDock';
 import { useStorefrontChrome } from '../features/customer/storefrontChrome';
 import { isDockRoute } from '../features/customer/navigation';
 import '../features/customer/styles/storefront.css';
+import '../features/customer/styles/ui-core-batch.css';
 import { useAuthStore } from '../store/authStore';
 import {customerOrdersPage} from '../services/customer-orders.service';
 import { useCustomerCommerceStore } from '../store/customerCommerceStore';
