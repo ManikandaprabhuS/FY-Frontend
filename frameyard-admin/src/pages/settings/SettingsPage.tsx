@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Settings, Globe, CreditCard, Lock, Bell, Store, Film, Phone } from 'lucide-react';
+import { Store, Film, Phone } from 'lucide-react';
 
 import HeroVideoSettings from './HeroVideoSettings';
 import ContactMediaSettings from './ContactMediaSettings';
@@ -13,10 +13,6 @@ export const SettingsPage: React.FC = () => {
     { id: 'homepage', label: 'Homepage', icon: <Film className="w-4 h-4" /> },
     { id: 'storyboard', label: 'Storyboard video', icon: <Film className="w-4 h-4" /> },
     { id: 'contact', label: 'Contact details', icon: <Phone className="w-4 h-4" /> },
-    { id: 'notifications', label: 'Notifications', icon: <Bell className="w-4 h-4" /> },
-    { id: 'security', label: 'Security', icon: <Lock className="w-4 h-4" /> },
-    { id: 'billing', label: 'Billing', icon: <CreditCard className="w-4 h-4" /> },
-    { id: 'domains', label: 'Domains', icon: <Globe className="w-4 h-4" /> },
   ];
 
   return (
@@ -126,17 +122,6 @@ export const SettingsPage: React.FC = () => {
           {activeTab === 'storyboard' && <ContactMediaSettings />}
           {activeTab === 'contact' && <ContactDetailsSettings />}
 
-          {activeTab !== 'general' && activeTab !== 'homepage' && activeTab !== 'storyboard' && activeTab !== 'contact' && (
-            <div className="bg-surface-container-lowest border border-outline-variant rounded-2xl p-12 flex flex-col items-center justify-center text-center shadow-sm animate-fade-in">
-              <div className="w-16 h-16 bg-surface-container rounded-full flex items-center justify-center mb-4 text-on-surface-variant">
-                <Settings className="w-8 h-8 opacity-50" />
-              </div>
-              <h3 className="text-lg font-semibold text-on-surface capitalize">{activeTab} Settings</h3>
-              <p className="text-sm text-on-surface-variant mt-2 max-w-sm">
-                This section is under construction. More configuration options will be available soon.
-              </p>
-            </div>
-          )}
         </div>
       </div>
     </div>
