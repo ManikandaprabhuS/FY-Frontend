@@ -1,5 +1,35 @@
 # FrameYaad Admin
 
+## 2026-12-03: Preserve notifications and simplify Settings
+
+Removed the notification Remove action from the shared admin/customer history page; mark-as-read, mark-all-as-read and order links are unchanged. Backend notification deletion now rejects every role with 403, preserving stored messages. No notification records were deleted. Removed only the unused Notifications, Security, Billing and Domains tabs/placeholders from Admin Settings; General, Homepage, Storyboard video and Contact details remain.
+
+## 2026-12-03: Customer and admin browser performance recheck
+
+Read-only Chromium/Edge local-development run against the dev API, with database writes blocked and Realtime disabled by the audit harness. These are single-run full-page loads, not production benchmarks, SPA-navigation benchmarks or guaranteed data-render times. First content is a heading/text readiness heuristic; settled time includes a 700ms observation window plus pending API completion. No page errors were observed. No app fixes or deployment performed.
+
+| Page | First content (s) | Requests settled (s) |
+|---|---:|---:|
+| Customer Home | 2.50 | 3.46 |
+| Products | 0.89 | 3.16 |
+| FrameYaad Arts | 0.91 | 1.61 |
+| Admin Overview | 1.26 | 10.28 |
+| Admin Products | 0.97 | 4.53 |
+| Admin Orders | 1.33 | 6.15 |
+| Admin Customers | 1.02 | 5.10 |
+| Admin Reviews | 0.93 | 4.50 |
+| Admin Appointments | 1.03 | 4.58 |
+| Admin Notifications | 4.87 | 5.58 |
+| Admin Employees | 0.93 | 3.70 |
+
+Measured follow-up targets: public catalogue GET took 1.41–1.49s on Home/Products; admin notification GETs took 2.35–8.63s; shared refund-request badge GETs took 2.14–7.62s; Overview users GETs took 7.91–8.94s. Repeated orders/users/notifications requests were observed in development, but React development effects and the intentionally disconnected Realtime harness must be separated from production behavior before changing cache/subscription logic. Auth checks on each full reload are expected and do not prove a SPA auth-refetch bug. Next: repeated production-build runs, real Realtime connection, query timings/EXPLAIN and payload analysis. Fast-anything's isolated CPU scan does not diagnose remote database/network latency or browser rendering. Checkout, customer account flows and every popup were not performance-certified by this recheck.
+
+## 2026-12-03: fast-anything performance inspection
+
+Verified and used fast-anything 1.5.0. An isolated frontend UI-test profile completed in 1.031 seconds with no ranked application hotspots; sampled time was primarily Node internals (37%), TypeScript (26%) and V8/native work (26%). This measures test tooling, not browser page-load performance. The isolated backend in-flight-test profiling attempt did not complete and was stopped; no backend timings or speedup are claimed.
+
+Source inspection confirms existing route-level lazy loading, parallel and paginated product/order/notification queries, HTTP compression, notification in-flight deduplication, shared Realtime connections and a 60-second disconnected fallback. No app code, database, email, deployment or Rust port was changed. Remaining work: browser navigation/network measurements and representative read-only API/database timings before choosing optimizations. Rust/Cargo is not installed; it is unnecessary for scanning and no port is justified by this initial evidence.
+
 ## 2026-11-28: Approved refund/replacement evidence cleanup
 
 Photo Cleanup > Refund evidence now allows selecting submitted APPROVED refunds and replacements by default, alongside closed requests. Pending/under-review requests and unsubmitted drafts still require the explicit warning override. Server checks enforce the same policy before and inside the deletion transaction. Confirmation removes private storage objects and marks file metadata deleted; it does not delete requests, close an approved task, change refund/replacement state, refund amounts, revenue or stock. Request text/audit records are intentionally retained for financial integrity. This reclaims media storage, not significant database table space. No automatic cleanup or migration added.

@@ -10,7 +10,6 @@ import { useNotificationStore } from '../../store/notificationStore';
 import type { Notification } from '../../types';
 import type { Pagination } from '../../services/contracts';
 import PaginationControls from '../../components/ui/PaginationControls';
-import { showError, showSuccess } from '../../utils/toast';
 import { Bell, CheckCircle2, Info, Check, XCircle } from 'lucide-react';
 
 const AdminNotificationsPage: React.FC = () => {
@@ -52,13 +51,8 @@ const AdminNotificationsPage: React.FC = () => {
     void load();
     return () => { active = false; };
   }, [page, filter, revision]);
-  const mutate = async (action: () => Promise<unknown>, message: string) => {
-    try { await action(); showSuccess(message); setRevision(value => value + 1); void useNotificationStore.getState().fetchNotifications(true); }
-    catch (failure) { showError(axios.isAxiosError(failure) ? failure.response?.data?.error?.message ?? 'Notification could not be updated.' : 'Notification could not be updated.'); }
-  };
   const markAllAsRead = () => { void useNotificationStore.getState().markAllAsRead(useAuthStore.getState().user ?? undefined); };
   const toggleNotificationRead = (id: string) => { void useNotificationStore.getState().toggleNotificationRead(id, useAuthStore.getState().user ?? undefined); };
-  const removeNotification = (id: string) => { void mutate(async () => { await notificationService.deleteNotification(id); if (notifications.length === 1 && page > 1) setPage(page - 1); }, 'Notification removed'); };
 
   const getIconForType = (type: string) => {
     switch (type) {
@@ -172,12 +166,6 @@ const AdminNotificationsPage: React.FC = () => {
                       Mark as read
                     </button>
                   )}
-                  <button
-                    onClick={() => removeNotification(notification.id)}
-                    className="text-xs font-semibold text-error hover:text-error/80 transition-colors"
-                  >
-                    Remove
-                  </button>
                 </div>
               </div>
               {!notification.read && (

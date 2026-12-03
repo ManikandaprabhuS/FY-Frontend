@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "command": [
+    "node",
+    "--test",
+    "tests/ui-system.test.mjs"
+  ],
+  "lang": "node",
+  "runtime": "C:\\Program Files\\nodejs\\node.exe",
+  "base": ".",
+  "wall": 1.030814,
+  "hotspots": [],
+  "ports": {},
+  "bench": null
+}
