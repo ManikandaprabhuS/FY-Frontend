@@ -6,10 +6,12 @@ import { Toaster } from 'react-hot-toast';
 import { toastOptions } from './utils/toast';
 import { ToastCard } from './components/ui/ToastCard';
 import AppErrorBoundary from './pages/errors/AppErrorBoundary';
+import {startSessionSync} from './services/session-sync';
 
 function App() {
   const checkAuth = useAuthStore(state => state.checkAuth);
   useEffect(() => { void checkAuth(); }, [checkAuth]);
+  useEffect(startSessionSync, []);
   return (
     <AppErrorBoundary>
       <RouterProvider router={router} />
