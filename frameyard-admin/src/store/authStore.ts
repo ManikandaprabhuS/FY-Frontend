@@ -63,6 +63,7 @@ interface AuthState {
   loginCustomer: (email: string, password: string) => Promise<boolean>;
   registerCustomer: (input: CustomerRegistrationInput) => Promise<CustomerRegistrationResult>;
   logout: () => Promise<void>;
+  expireSession: () => void;
   checkAuth: () => Promise<void>;
   updateProfile: (profileData: Partial<User>) => Promise<boolean>;
   changePassword: (currentPassword: string, newPassword: string) => Promise<boolean>;
@@ -205,10 +206,12 @@ if (token) {
   },
 
   logout: async () => {
+  const logoutUserId=get().user?.id;
   set({ loading: true });
 
   try {
     await authService.logout();
+    if(logoutUserId){try{localStorage.setItem('fy_global_logout',JSON.stringify({userId:logoutUserId,at:Date.now()}));}catch{/* Server revocation succeeded even if storage is unavailable. */}}
 
     clearStoredAuthToken();
     useCustomerCommerceStore.getState().setCartOwner(null);
@@ -222,6 +225,7 @@ if (token) {
     });
 
   } catch {
+    showError('Signed out on this device, but other sessions could not be revoked. Please sign in and try again.', {id:'global-logout-failed'});
 
     clearStoredAuthToken();
     useCustomerCommerceStore.getState().setCartOwner(null);
@@ -235,6 +239,11 @@ if (token) {
     });
   }
 },
+  expireSession: () => {
+    clearStoredAuthToken();
+    useCustomerCommerceStore.getState().setCartOwner(null);
+    set({user:null,token:null,isAuthenticated:false,status:'unauthenticated',verificationError:null,loading:false,authChecked:true});
+  },
   checkAuth: async () => {
     if (authCheckPromise) return authCheckPromise;
     const checkingToken = getStoredAuthToken();
