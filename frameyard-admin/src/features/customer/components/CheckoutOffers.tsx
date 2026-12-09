@@ -247,11 +247,11 @@ const Disclosure=({id,icon,title,status,tone,open,onToggle,children}:{id:string;
  * once the server has returned the placed order.
  */
 const PlaceOrderButton=({variant,busy,disabled,failed,onPlace}:{variant:"panel"|"bar";busy:boolean;disabled:boolean;failed:number;onPlace:()=>void})=>
- <button type="button" className={"fy-co-place fy-co-place--"+variant} data-busy={busy||undefined} disabled={disabled} aria-busy={busy||undefined} onClick={onPlace}>
+ <><p className="text-xs leading-relaxed">By placing this order you agree to our <Link to="/terms-and-conditions" className="underline">Terms</Link>, <Link to="/privacy-policy" className="underline">Privacy</Link>, <Link to="/shipping-policy" className="underline">Shipping</Link> and <Link to="/refund-policy" className="underline">Refund</Link> policies.</p><button type="button" className={"fy-co-place fy-co-place--"+variant} data-busy={busy||undefined} disabled={disabled} aria-busy={busy||undefined} onClick={onPlace}>
   <span className="fy-co-place__shake" key={failed} data-failed={failed>0||undefined}>
    {busy?<><FrameSpinner/>Placing order…</>:"Place order"}
   </span>
- </button>;
+ </button></>;
 
 /**
  * Shown only after the server returns the placed order. A frame closes in side by side, and

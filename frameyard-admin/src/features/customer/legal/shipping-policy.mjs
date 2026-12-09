@@ -1,0 +1,8 @@
+export default f=>({slug:'shipping-policy',title:'Shipping Policy',description:'FrameYaad shipping coverage, delivery estimates, order updates and support.',intro:'We ship across India. Products are made to order.',sections:[
+ ['estimates','Delivery estimates',[`Estimated delivery is ${f.deliveryDaysMin} to ${f.deliveryDaysMax} days from order placement. Timing varies with your location and is an estimate, not a guaranteed delivery date.`]],
+ ['delays','Possible delays',['Floods, cyclones, heavy rain, strikes, road closures, courier problems, public holidays and other events beyond our control may delay delivery. We share available order updates through notifications and email.']],
+ ['tracking','Order updates',['View My Orders and notifications for available progress updates: Placed, Processing, Ready to Ship, Shipped and Delivered.']],
+ ...((f.payments.cod||f.payments.online)?[['payment','Payment and delivery',[...(f.payments.cod?['For Cash on Delivery orders, payment is collected upon delivery. Please keep the payable amount ready.']:[]),...(f.payments.online?['For online orders, payment is completed before confirmation. Available payment methods and any delivery charge are shown before placing the order.']:[])]]]:[]),
+ ['address','Delivery address',['Provide a complete, correct address and a working phone number. If an order cannot be delivered, we will contact you to discuss the issue.']],
+ ['damage','Damaged packages',['Inspect your package on delivery. If it appears damaged, photos or an unboxing video can help us review the problem. Contact us within 48 hours. Evidence can be shared with the team through WhatsApp when requested; it is not a mandatory website upload. See the Refund Policy.']]
+]});

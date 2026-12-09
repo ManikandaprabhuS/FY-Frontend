@@ -2,6 +2,7 @@ import React, { FormEvent, useState } from 'react';
 import axios from 'axios';
 import { BriefcaseBusiness, Camera, LucideIcon, Mail, MapPin, Phone, Send, Share2 } from 'lucide-react';
 import footerCraftsmanship from '../../../assets/footer-craftsmanship.webp';
+import {facts,legalLinks} from '../legal/content.mjs';
 import { newsletterService } from '../../../services/newsletter.service';
 
 interface SocialLink {
@@ -23,24 +24,20 @@ const socialLinks: SocialLink[] = [
 ];
 
 const contactItems: ContactItem[] = [
-  { label: 'Phone', value: '+91 98765 43210', icon: Phone },
-  { label: 'Email', value: 'hello@frameyaad.com', icon: Mail },
+  { label: 'Phone', value: facts.phone, icon: Phone },
+  { label: 'Email', value: facts.email, icon: Mail },
   {
     label: 'Address',
     value: (
       <>
-        FrameYaad
-        <br />
-        Oddanchatram, Tamil Nadu
-        <br />
-        India
+        {facts.workshops.filter(workshop=>workshop.address).map(workshop=><span key={workshop.address}>{workshop.name}<br/>{workshop.address}</span>)}
       </>
     ),
     icon: MapPin,
   },
 ];
 
-const quickLinks = ['Privacy Policy', 'Terms & Conditions', 'Refund Policy'];
+const quickLinks = legalLinks;
 
 const FooterIllustration: React.FC = () => (
   <div className="relative overflow-hidden bg-white">
@@ -184,11 +181,11 @@ const Footer: React.FC = () => {
           <div className="mt-7 border-t border-white/10 pt-5 sm:mt-8">
             <div className="flex flex-col gap-3 text-sm text-white/55 md:flex-row md:items-center md:justify-between">
               <p>© 2026 FrameYaad. All Rights Reserved.</p>
-              <nav className="flex flex-col gap-2 sm:flex-row sm:items-center sm:gap-6" aria-label="Footer quick links">
+              <nav className="flex flex-wrap items-center gap-x-6 gap-y-2" aria-label="Legal">
                 <a href="/frameyaad-arts" className="transition hover:text-white">FrameYaad Arts</a>
                 {quickLinks.map((link) => (
-                  <a key={link} href="#" className="transition hover:text-white">
-                    {link}
+                  <a key={link.path} href={link.path} className="transition hover:text-white">
+                    {link.path==='/refund-policy'?'Refund Policy':link.title}
                   </a>
                 ))}
               </nav>

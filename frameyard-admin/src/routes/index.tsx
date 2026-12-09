@@ -48,6 +48,7 @@ const CustomerOrdersPage = lazy(() => import('../features/customer/pages/Custome
 const BookAppointmentPage = lazy(() => import('../features/customer/pages/BookAppointmentPage'));
 const ContactUsPage = lazy(() => import('../features/customer/pages/ContactUsPage'));
 const StudioPage = lazy(() => import('../features/customer/pages/StudioPage'));
+const LegalPage = lazy(() => import('../features/customer/legal/LegalPage'));
 const LazyFallback = <AuthPendingScreen />;
 const RefundRequestsPage=lazy(()=>import('../pages/refund-requests/RefundRequestsPage'));
 const lazyElement = (element: React.ReactNode) => <Suspense fallback={LazyFallback}>{element}</Suspense>;
@@ -59,6 +60,8 @@ export const router = createBrowserRouter([
     errorElement: <RouterErrorBoundary />,
     children: [
       { path: '/', element: <CustomerHomePage /> },
+      ...['terms-and-conditions','privacy-policy','shipping-policy','refund-policy'].map(path=>({path:'/'+path,element:<LegalPage/>})),
+      {path:'/returns-and-refunds',element:<Navigate to="/refund-policy" replace/>},
       { path: '/products', element: <CustomerProductsPage /> },
       { path: '/frameyaad-arts', element: <CustomerProductsPage key="frameyaad-arts" artsOnly /> },
       { path: '/product/:slug', element: <ResourceRoute parameter="slug" apiRoot="/products/public"><CustomerProductDetailsPage /></ResourceRoute> },

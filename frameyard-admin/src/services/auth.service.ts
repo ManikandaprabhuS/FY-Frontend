@@ -16,10 +16,11 @@ type AuthData = {
 };
 
 export type CustomerRegistrationInput = {
+  dateOfBirth: string;
   name: string;
   email: string;
   password: string;
-  phoneNumber?: string;
+  phoneNumber: string;
   gender: 'MALE' | 'FEMALE';
 };
 
