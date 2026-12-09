@@ -7,6 +7,7 @@ import {useAuthStore} from '../../../store/authStore';
 import {showWarning} from '../../../utils/toast';
 import {BRAND_NAME,STUDIO_PATH} from '../navigation';
 import '../styles/menu-drawer.css';
+import LegalLinks from '../legal/LegalLinks';
 
 type Props={
  open:boolean;
@@ -103,6 +104,7 @@ export default function CustomerMenuDrawer({open,onClose,onOpenWishlist,wishlist
       <button type="button" onClick={wishlist} disabled={checking} className={"fy-mobile-menu__link"+(location.pathname==="/profile"&&location.hash==="#wishlist"?" is-active":"")}><Heart aria-hidden="true"/><span>Wishlist</span>{customer&&wishlistCount>0&&<span className="fy-mobile-menu__saved">{wishlistCount} saved</span>}</button>
       {services.map(({name,path,icon:Icon,protected:requiresAuth})=><NavLink key={path} to={path} aria-disabled={checking&&requiresAuth||undefined} onClick={event=>requiresAuth?protectedLink(event,path):onClose()} className={({isActive})=>'fy-mobile-menu__link'+(isActive&&(!requiresAuth||location.hash==='#orders')?' is-active':'')}><Icon aria-hidden="true"/><span>{name}</span></NavLink>)}
      </nav>
+     <div onClick={onClose}><LegalLinks/></div>
     </div>
     <footer className="fy-mobile-menu__footer">
      {checking?<div className="fy-mobile-menu__footer-skeleton" aria-hidden="true"/>:<Link to="/profile" onClick={onClose} className="fy-mobile-menu__cta"><UserRound aria-hidden="true"/><span>{customer?'Your account':'Sign in or create account'}</span>{customer&&<ArrowRight aria-hidden="true"/>}</Link>}

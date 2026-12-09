@@ -5,6 +5,7 @@ import {contactMediaService,type ContactContent} from "../../../services/contact
 import {siteMediaService} from "../../../services/site-media.service";
 import {showWarning} from "../../../utils/toast";
 import ContactFramingBanner from "../components/ContactFramingBanner";
+import LegalLinks from '../legal/LegalLinks';
 import {CONTACT_DEFAULT_POSTER} from "../data/contactDefaults";
 import {prefersReducedMotion} from "../animationConfig";
 import "../styles/contact.css";
@@ -67,6 +68,6 @@ export default function ContactUsPage(){
    <article className="fy-contact-card"><Mail aria-hidden="true"/><div><h2>Email us</h2><p>Drop us an email and we’ll get back to you shortly.</p>{details.email?<a className="fy-contact-pill" href={"mailto:"+encodeURIComponent(details.email).replace("%40","@")}><span>{details.email}</span></a>:<p className="fy-contact-card__pending">Email details coming soon.</p>}</div></article>
    <article className="fy-contact-card"><MapPin aria-hidden="true"/><div><h2>Visit our studio</h2><p>Explore our frame collections and customization options.</p>{details.studioName||details.address?<address className="fy-contact-pill"><span>{[details.studioName,details.address].filter(Boolean).join(" · ")}</span></address>:<p className="fy-contact-card__pending">Studio details coming soon.</p>}</div></article>
   </section>
-  <div className="fy-contact-banner-wrap"><ContactFramingBanner imageUrl={content.bannerImageUrl}/></div>
+  <div className="fy-contact-banner-wrap"><ContactFramingBanner imageUrl={content.bannerImageUrl}/><LegalLinks/></div>
  </div>;
 }

@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { useForm, type UseFormRegisterReturn } from 'react-hook-form';
 import { Link } from 'react-router-dom';
+import {isAdultBirthDate,latestAdultBirthDate,ADULT_REGISTRATION_MESSAGE} from '../../../utils/registration-age';
 import { AlertCircle, ArrowRight, Eye, EyeOff } from 'lucide-react';
 import { FrameSpinner } from '../../../components/loaders/FrameLoader';
 
@@ -12,7 +13,7 @@ import '../styles/auth.css';
 
 export type AuthMode = 'login' | 'register';
 export type LoginValues = { email: string; password: string };
-export type RegistrationValues = LoginValues & { name: string; phoneNumber: string; confirmPassword: string; gender: 'MALE' | 'FEMALE' };
+export type RegistrationValues = LoginValues & { name: string; phoneNumber: string; confirmPassword: string; gender: 'MALE' | 'FEMALE'; dateOfBirth: string };
 
 const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
@@ -101,7 +102,8 @@ const RegistrationForm: React.FC<{ loading: boolean; error: string | null; onSub
       <p className="fy-auth__lead">Create an account to check out faster and keep every order in one place.</p>
       <div className="fy-auth__fields fy-auth__fields--grid">
         <Field label="Full name" autoComplete="name" error={errors.name?.message} registration={register('name', { required: 'Full name is required', minLength: { value: 2, message: 'Name must contain at least 2 characters' }, maxLength: { value: 120, message: 'Name is too long' } })} />
-        <Field label="Phone number" optional type="tel" autoComplete="tel" inputMode="tel" error={errors.phoneNumber?.message} registration={register('phoneNumber', { validate: (value) => !value || (value.trim().length >= 7 && value.trim().length <= 20) || 'Phone number must contain 7–20 characters' })} />
+        <Field label="Phone number" type="tel" autoComplete="tel" inputMode="tel" error={errors.phoneNumber?.message} registration={register('phoneNumber', { required:'Phone number is required', validate: (value) => (value.trim().length >= 7 && value.trim().length <= 20) || 'Phone number must contain 7–20 characters' })} />
+        <Field label="Date of birth" type="date" autoComplete="bday" max={latestAdultBirthDate()} hint={ADULT_REGISTRATION_MESSAGE} error={errors.dateOfBirth?.message} registration={register('dateOfBirth',{required:'Date of birth is required',validate:value=>isAdultBirthDate(value)||ADULT_REGISTRATION_MESSAGE})}/>
         <fieldset className="fy-auth__span fy-auth__choice" aria-invalid={Boolean(errors.gender) || undefined}>
           <legend>Gender</legend>
           <div className="fy-auth__choice-row">
@@ -127,7 +129,7 @@ const RegistrationForm: React.FC<{ loading: boolean; error: string | null; onSub
   );
 };
 
-const Field: React.FC<{ label: string; type?: string; autoComplete?: string; inputMode?: React.HTMLAttributes<HTMLInputElement>['inputMode']; optional?: boolean; hint?: string; error?: string; registration: UseFormRegisterReturn }> = ({ label, type = 'text', autoComplete, inputMode, optional, hint, error, registration }) => {
+const Field: React.FC<{ label: string; type?: string; autoComplete?: string; max?: string; inputMode?: React.HTMLAttributes<HTMLInputElement>['inputMode']; optional?: boolean; hint?: string; error?: string; registration: UseFormRegisterReturn }> = ({ label, type = 'text', autoComplete, max, inputMode, optional, hint, error, registration }) => {
   const [shown, setShown] = useState(false);
   const id = `fy-auth-${registration.name}`;
   const password = type === 'password';
@@ -136,7 +138,7 @@ const Field: React.FC<{ label: string; type?: string; autoComplete?: string; inp
     <div className="fy-auth__field" data-invalid={error ? true : undefined}>
       <label htmlFor={id}>{label}{optional && <span> (optional)</span>}</label>
       <div className="fy-auth__control">
-        <input id={id} {...registration} type={password && shown ? 'text' : type} autoComplete={autoComplete} inputMode={inputMode} aria-invalid={Boolean(error)} aria-describedby={described} />
+        <input id={id} {...registration} required={!optional} type={password && shown ? 'text' : type} autoComplete={autoComplete} max={max} inputMode={inputMode} aria-invalid={Boolean(error)} aria-describedby={described} />
         {password && (
           <button type="button" className="fy-auth__reveal" onClick={() => setShown((value) => !value)} aria-label={shown ? 'Hide password' : 'Show password'} aria-pressed={shown}>
             {shown ? <EyeOff aria-hidden="true" /> : <Eye aria-hidden="true" />}

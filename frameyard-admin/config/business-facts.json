@@ -1,0 +1,6 @@
+{
+ "brandName":"FrameYaad","siteUrl":"https://frameyaad.com",
+ "workshops":[{"name":"Frame Yaad Store","address":"Palani Road, BPCL Pertrol Bunk Opposite, Frame Yaad Store, Oddanchatram - 624619, Dindigul, Tamil Nadu, India"}],
+ "email":"frameyaad@gmail.com","phone":"+91 75982 04583","gstin":"","grievanceOfficer":"","jurisdiction":"",
+ "deliveryDaysMin":3,"deliveryDaysMax":6,"payments":{"cod":true,"online":false}
+}

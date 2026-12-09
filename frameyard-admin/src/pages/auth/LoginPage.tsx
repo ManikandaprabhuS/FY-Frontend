@@ -3,13 +3,14 @@ import { Link, Navigate, useLocation } from 'react-router-dom';
 import AuthPendingScreen from '../../components/auth/AuthPendingScreen';
 import { safeAuthReturnPath } from '../../utils/auth-return-path';
 import useAuth from '../../hooks/useAuth';
-import { LoaderCircle, LogIn } from 'lucide-react';
+import { LoaderCircle, LogIn, Eye, EyeOff } from 'lucide-react';
 import fyLogoIcon from '../../assets/fy-logo-icon.jpeg';
 import { showSuccess, showWarning } from '../../utils/toast';
 
 export const LoginPage: React.FC = () => {
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
+  const [showPassword, setShowPassword] = useState(false);
   const { login, loading, error, status, verificationError, checkAuth, user, clearError } = useAuth();
   const location = useLocation();
   const returnTo = safeAuthReturnPath((location.state as { returnTo?: unknown } | null)?.returnTo, 'admin');
@@ -65,17 +66,18 @@ export const LoginPage: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-bold uppercase tracking-wider text-on-surface-variant mb-2">
+            <label htmlFor="staff-password" className="block text-xs font-bold uppercase tracking-wider text-on-surface-variant mb-2">
               Password
             </label>
-            <input
-              type="password"
+            <div className="relative"><input
+              id="staff-password"
+              type={showPassword?'text':'password'}
               value={password}
               onChange={(e) => setPassword(e.target.value)}
-              className="w-full border border-outline-variant rounded-xl p-3 text-sm bg-surface-container-lowest focus:ring-2 focus:ring-primary/20 focus:border-primary outline-none transition-all"
+              className="w-full border border-outline-variant rounded-xl p-3 pr-14 text-sm bg-surface-container-lowest focus:ring-2 focus:ring-primary/20 focus:border-primary outline-none transition-all"
               placeholder="••••••••"
               required
-            />
+            /><button type="button" aria-label={showPassword?'Hide password':'Show password'} aria-pressed={showPassword} aria-controls="staff-password" onClick={()=>setShowPassword(value=>!value)} className="absolute right-1 top-1/2 grid h-11 w-11 -translate-y-1/2 place-items-center rounded-lg text-on-surface-variant hover:bg-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">{showPassword?<EyeOff className="h-5 w-5" aria-hidden="true"/>:<Eye className="h-5 w-5" aria-hidden="true"/>}</button></div>
           </div>
 
           <Link to="/fyadminlogin/forgot-password" className="self-end text-sm font-semibold underline underline-offset-4 focus-visible:outline focus-visible:outline-2">Forgot password?</Link>

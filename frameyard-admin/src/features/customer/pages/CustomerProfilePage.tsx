@@ -110,7 +110,8 @@ const CustomerProfilePage: React.FC = () => {
               email: values.email.trim().toLowerCase(),
               password: values.password,
               gender: values.gender,
-              ...(values.phoneNumber.trim() ? { phoneNumber: values.phoneNumber.trim() } : {}),
+              dateOfBirth: values.dateOfBirth,
+              phoneNumber: values.phoneNumber.trim(),
             });
             if (!result.success) return;
             setCelebration(result.confirmationRequired
